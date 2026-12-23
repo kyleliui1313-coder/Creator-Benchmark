@@ -83,47 +83,50 @@ def materialize_benchmark(lock_path: Path, out_dir: Path, seed: int = 20261223) 
             b_dir.mkdir(parents=True, exist_ok=True)
             (b_dir / f"{sn}.mpd").write_text(mpd_text, encoding="utf-8")
 
-            # Generate T5-A and T5-B cases for non-huge (<600 parts) held-out sets
+            # Generate multi-seed T5-A (2x) and multi-defect T5-B (3x) cases from compact 32-set pool
             if bucket != "large_scale_600_plus":
                 asm = parse_mpd_text(mpd_text, assembly_id=sn)
                 if asm.num_parts >= 10:
-                    t5a = generate_t5a_fragmentation_case(asm, split_fraction=0.5, seed=seed)
-                    if t5a.reducible_parts > 0:
-                        (t5a_dir / f"{sn}_frag.ldr").write_text(
-                            export_assembly_to_ldr(t5a.fragmented_input), encoding="utf-8"
+                    for variant_idx, frac in enumerate((0.5, 0.85)):
+                        t5a = generate_t5a_fragmentation_case(asm, split_fraction=frac, seed=seed + variant_idx)
+                        if t5a.reducible_parts > 0:
+                            (t5a_dir / f"{sn}_v{variant_idx}_frag.ldr").write_text(
+                                export_assembly_to_ldr(t5a.fragmented_input), encoding="utf-8"
+                            )
+                            (t5a_dir / f"{sn}_v{variant_idx}_opt.ldr").write_text(
+                                export_assembly_to_ldr(t5a.optimal_reference), encoding="utf-8"
+                            )
+                            t5a_manifest.append(
+                                {
+                                    "case_id": t5a.case_id,
+                                    "set_num": sn,
+                                    "bucket": bucket,
+                                    "variant": variant_idx,
+                                    "n_frag": t5a.fragmented_input.num_parts,
+                                    "n_opt": t5a.optimal_reference.num_parts,
+                                    "reducible_parts": t5a.reducible_parts,
+                                }
+                            )
+
+                    for d_idx in range(3):
+                        defect = defect_cycle[(len(t5b_manifest) + d_idx) % len(defect_cycle)]
+                        t5b = generate_t5b_defect_case(asm, defect_type=defect, seed=seed + d_idx)
+                        (t5b_dir / f"{sn}_d{d_idx}_{defect}_broken.ldr").write_text(
+                            export_assembly_to_ldr(t5b.broken_assembly), encoding="utf-8"
                         )
-                        (t5a_dir / f"{sn}_opt.ldr").write_text(
-                            export_assembly_to_ldr(t5a.optimal_reference), encoding="utf-8"
+                        (t5b_dir / f"{sn}_d{d_idx}_{defect}_clean.ldr").write_text(
+                            export_assembly_to_ldr(t5b.clean_reference), encoding="utf-8"
                         )
-                        t5a_manifest.append(
+                        t5b_manifest.append(
                             {
-                                "case_id": t5a.case_id,
+                                "case_id": t5b.case_id,
                                 "set_num": sn,
                                 "bucket": bucket,
-                                "n_frag": t5a.fragmented_input.num_parts,
-                                "n_opt": t5a.optimal_reference.num_parts,
-                                "reducible_parts": t5a.reducible_parts,
+                                "defect_type": defect,
+                                "target_instance_ids": list(t5b.target_instance_ids),
+                                "untouched_count": len(t5b.untouched_instance_ids),
                             }
                         )
-
-                    defect = defect_cycle[len(t5b_manifest) % len(defect_cycle)]
-                    t5b = generate_t5b_defect_case(asm, defect_type=defect, seed=seed)
-                    (t5b_dir / f"{sn}_broken.ldr").write_text(
-                        export_assembly_to_ldr(t5b.broken_assembly), encoding="utf-8"
-                    )
-                    (t5b_dir / f"{sn}_clean.ldr").write_text(
-                        export_assembly_to_ldr(t5b.clean_reference), encoding="utf-8"
-                    )
-                    t5b_manifest.append(
-                        {
-                            "case_id": t5b.case_id,
-                            "set_num": sn,
-                            "bucket": bucket,
-                            "defect_type": defect,
-                            "target_instance_ids": list(t5b.target_instance_ids),
-                            "untouched_count": len(t5b.untouched_instance_ids),
-                        }
-                    )
 
             if len(found) == len(bucket_by_set):
                 break

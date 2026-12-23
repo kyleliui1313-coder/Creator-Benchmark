@@ -4,13 +4,14 @@
   "status": "frozen_v1.0",
   "source_dataset": "huggingface:DylanRiden/sets_lego_omr_full",
   "selection_seed": 20261223,
-  "frozen_at_utc": "2026-12-23T09:52:41Z",
+  "frozen_at_utc": "2026-12-23T10:12:14Z",
   "corpus_summary": {
     "total_omr_sets_indexed": 1373,
-    "heldout_omr_sets_count": 120,
-    "clean_training_omr_sets_count": 1253,
+    "heldout_omr_sets_count": 40,
+    "heldout_omr_ratio_pct": 2.91,
+    "clean_training_omr_sets_count": 1333,
     "t3_real_world_images_count": 80,
-    "t4_unseen_ldraw_parts_count": 53,
+    "t4_unseen_ldraw_parts_count": 15,
     "t4_unseen_external_meshes_count": 40,
     "training_overlap_verified_zero": true
   },
@@ -33,59 +34,21 @@
   },
   "zero_leakage_exclusions": {
     "excluded_ldraw_part_ids": [
-      "14696.dat",
-      "15444.dat",
-      "15561.dat",
-      "16599.dat",
-      "191936d.dat",
-      "195075b.dat",
-      "2579.dat",
-      "2580.dat",
-      "2619.dat",
-      "26910.dat",
-      "26912.dat",
-      "26913.dat",
-      "27257.dat",
-      "2742.dat",
+      "14707.dat",
       "30124b.dat",
-      "30285.dat",
-      "30373.dat",
-      "3145.dat",
-      "32061.dat",
-      "3228a.dat",
-      "35578.dat",
-      "3587.dat",
-      "397.dat",
-      "4094b.dat",
-      "421.dat",
-      "4220.dat",
-      "44572.dat",
+      "30209.dat",
+      "30211.dat",
+      "30212.dat",
+      "30213.dat",
+      "30608.dat",
+      "4483.dat",
+      "4518b.dat",
+      "45707.dat",
       "47405.dat",
-      "47406.dat",
-      "51523.dat",
-      "53178.dat",
-      "53551.dat",
-      "57028d.dat",
-      "57900.dat",
-      "58147.dat",
-      "58148.dat",
-      "58149.dat",
-      "58150.dat",
-      "60800b.dat",
-      "63324.dat",
-      "63327.dat",
+      "47712.dat",
+      "47713.dat",
       "63971.dat",
-      "64290.dat",
-      "64847.dat",
-      "71016.dat",
-      "73081.dat",
-      "758.dat",
-      "820675a.dat",
-      "88422.dat",
-      "92259.dat",
-      "9244.dat",
-      "92579.dat",
-      "96491.dat"
+      "71016.dat"
     ],
     "excluded_external_mesh_hashes": [
       "8d58d37ea20ac90fac5c990132907fc9b292739e168844d946da1b46fab208fb",
@@ -333,515 +296,163 @@
     ],
     "heldout_omr_set_ids": {
       "vehicles": [
-        "10158-1",
-        "10170-1",
-        "1477-1",
-        "167-1",
-        "31027-1",
-        "3183-1",
-        "3221-1",
-        "3442-1",
-        "40190-1",
-        "40192-1",
-        "42036-1",
-        "6357-1",
-        "6361-1",
-        "6480-1",
-        "6503-1",
-        "6526-1",
-        "6530-1",
-        "6601-1",
-        "6652-1",
-        "6677-1",
-        "6678-1",
-        "6680-1",
-        "75892-1",
-        "7632-1",
-        "7801-1",
-        "8134-1",
-        "8193-1",
-        "8194-1",
-        "8259-1",
-        "8260-1",
-        "8418-1",
-        "8663-1",
-        "8840-1",
-        "8848-1",
-        "9094-1"
+        "107-2",
+        "31040-1",
+        "75895-1",
+        "7733-1",
+        "7902-1",
+        "8123-1",
+        "8132-1",
+        "8151-1",
+        "8643-1",
+        "8832-1"
       ],
       "aircraft_space": [
-        "1702-1",
-        "3178-1",
-        "358-1",
-        "4487-1",
-        "5982-1",
-        "6346-1",
-        "6482-1",
-        "6626-1",
-        "6781-1",
-        "6822-1",
-        "6841-1",
-        "6844-1",
+        "40335-1",
+        "42044-1",
+        "4488-1",
         "6870-1",
-        "6880-1",
-        "6886-1",
-        "6893-1",
-        "6896-1",
-        "6901-1",
-        "6955-1",
-        "6984-1",
-        "7150-1",
-        "8099-1",
-        "8202-1",
-        "918-1",
-        "9394-1"
+        "6919-1",
+        "6959-1",
+        "6966-1",
+        "7903-1"
       ],
       "architecture": [
-        "1210-2",
-        "21013-1",
-        "21016-1",
-        "21018-1",
-        "21022-1",
-        "21041-1",
-        "31009-1",
-        "3187-1",
-        "374-1",
-        "3796-1",
-        "3934-1",
-        "40141-1",
-        "41092-1",
-        "60101-1",
-        "6073-1",
-        "6102-1",
-        "6369-1",
-        "6402-1",
-        "6861-2",
-        "894-1"
+        "21009-1",
+        "40182-1",
+        "40195-1",
+        "6363-1",
+        "6373-1",
+        "7796-1",
+        "7997-1"
       ],
       "mechs_creatures": [
-        "30054-1",
-        "30285-1",
-        "31088-1",
-        "40354-1",
-        "40431-1",
         "4489-1",
-        "4495-1",
-        "5764-1",
         "5934-1",
-        "6043-1",
         "6516-1",
         "6599-1",
-        "6615-1",
-        "6679-1",
+        "6889-1",
         "6951-1",
-        "7106-1",
-        "7269-1",
-        "7657-1",
-        "8182-1",
-        "8642-1"
+        "7106-1"
       ],
       "large_scale_600_plus": [
+        "10174-1",
         "10175-1",
-        "10214-1",
         "10240-1",
-        "10270-1",
-        "3315-1",
-        "42000-1",
-        "42024-1",
-        "42049-1",
-        "42052-1",
-        "42124-1",
-        "6399-1",
-        "70814-1",
-        "70816-1",
-        "75253-1",
-        "7637-1",
-        "8154-1",
-        "8245-1",
-        "8275-1",
-        "8855-1",
-        "8859-1"
+        "10251-1",
+        "42039-1",
+        "5540-1",
+        "6080-1",
+        "8289-1"
       ]
     },
     "heldout_omr_set_catalog": {
       "vehicles": [
         {
-          "set_num": "10158-1",
-          "name": "High Speed Train Car",
-          "year": "2004",
-          "theme_id": "105",
-          "parsed_instances": 165,
-          "img_url": "https://cdn.rebrickable.com/media/sets/10158-1.jpg"
-        },
-        {
-          "set_num": "10170-1",
-          "name": "TTX Intermodal Double-Stack Car",
-          "year": "2005",
-          "theme_id": "236",
-          "parsed_instances": 240,
-          "img_url": "https://cdn.rebrickable.com/media/sets/10170-1.jpg"
-        },
-        {
-          "set_num": "1477-1",
-          "name": "Red Race Car Number 3",
-          "year": "1991",
-          "theme_id": "67",
-          "parsed_instances": 45,
-          "img_url": "https://cdn.rebrickable.com/media/sets/1477-1.jpg"
-        },
-        {
-          "set_num": "167-1",
-          "name": "Loading Ramp and Car Transport Wagon",
-          "year": "1978",
-          "theme_id": "235",
-          "parsed_instances": 114,
-          "img_url": "https://cdn.rebrickable.com/media/sets/167-1.jpg"
-        },
-        {
-          "set_num": "31027-1",
-          "name": "Blue Racer",
-          "year": "2015",
-          "theme_id": "672",
-          "parsed_instances": 55,
-          "img_url": "https://cdn.rebrickable.com/media/sets/31027-1.jpg"
-        },
-        {
-          "set_num": "3183-1",
-          "name": "Stephanie's Cool Convertible",
-          "year": "2012",
-          "theme_id": "494",
-          "parsed_instances": 143,
-          "img_url": "https://cdn.rebrickable.com/media/sets/3183-1.jpg"
-        },
-        {
-          "set_num": "3221-1",
-          "name": "LEGO Truck",
-          "year": "2010",
-          "theme_id": "63",
-          "parsed_instances": 288,
-          "img_url": "https://cdn.rebrickable.com/media/sets/3221-1.jpg"
-        },
-        {
-          "set_num": "3442-1",
-          "name": "LEGOLAND California Truck",
-          "year": "1998",
-          "theme_id": "50",
-          "parsed_instances": 110,
-          "img_url": "https://cdn.rebrickable.com/media/sets/3442-1.jpg"
-        },
-        {
-          "set_num": "40190-1",
-          "name": "F138",
-          "year": "2014",
-          "theme_id": "598",
-          "parsed_instances": 85,
-          "img_url": "https://cdn.rebrickable.com/media/sets/40190-1.jpg"
-        },
-        {
-          "set_num": "40192-1",
-          "name": "250 GTO",
-          "year": "2014",
-          "theme_id": "598",
-          "parsed_instances": 40,
-          "img_url": "https://cdn.rebrickable.com/media/sets/40192-1.jpg"
-        },
-        {
-          "set_num": "42036-1",
-          "name": "Street Motorcycle",
-          "year": "2015",
-          "theme_id": "1",
-          "parsed_instances": 447,
-          "img_url": "https://cdn.rebrickable.com/media/sets/42036-1.jpg"
-        },
-        {
-          "set_num": "6357-1",
-          "name": "Stunt 'Copter N' Truck",
-          "year": "1988",
-          "theme_id": "67",
-          "parsed_instances": 192,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6357-1.jpg"
-        },
-        {
-          "set_num": "6361-1",
-          "name": "Mobile Crane",
-          "year": "1986",
-          "theme_id": "67",
-          "parsed_instances": 170,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6361-1.jpg"
-        },
-        {
-          "set_num": "6480-1",
-          "name": "Hook and Ladder Truck",
-          "year": "1986",
-          "theme_id": "67",
-          "parsed_instances": 164,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6480-1.jpg"
-        },
-        {
-          "set_num": "6503-1",
-          "name": "Sprint Racer",
-          "year": "1988",
-          "theme_id": "67",
-          "parsed_instances": 38,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6503-1.jpg"
-        },
-        {
-          "set_num": "6526-1",
-          "name": "Red Line Racer",
-          "year": "1989",
-          "theme_id": "67",
-          "parsed_instances": 53,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6526-1.jpg"
-        },
-        {
-          "set_num": "6530-1",
-          "name": "Sport Coupe",
-          "year": "1990",
-          "theme_id": "67",
-          "parsed_instances": 49,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6530-1.jpg"
-        },
-        {
-          "set_num": "6601-1",
-          "name": "Ice Cream Cart",
+          "set_num": "107-2",
+          "name": "Canada Post Mail Truck",
           "year": "1985",
           "theme_id": "67",
-          "parsed_instances": 36,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6601-1.jpg"
+          "parsed_instances": 143,
+          "img_url": "https://cdn.rebrickable.com/media/sets/107-2.jpg"
         },
         {
-          "set_num": "6652-1",
-          "name": "Construction Truck",
-          "year": "1983",
-          "theme_id": "67",
-          "parsed_instances": 51,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6652-1.jpg"
+          "set_num": "31040-1",
+          "name": "Desert Racers",
+          "year": "2016",
+          "theme_id": "672",
+          "parsed_instances": 68,
+          "img_url": "https://cdn.rebrickable.com/media/sets/31040-1.jpg"
         },
         {
-          "set_num": "6677-1",
-          "name": "Motocross Racing",
-          "year": "1986",
-          "theme_id": "67",
-          "parsed_instances": 197,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6677-1.jpg"
-        },
-        {
-          "set_num": "6678-1",
-          "name": "Excavator",
-          "year": "1980",
-          "theme_id": "67",
-          "parsed_instances": 69,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6678-1.jpg"
-        },
-        {
-          "set_num": "6680-1",
-          "name": "Ambulance",
-          "year": "1981",
-          "theme_id": "67",
-          "parsed_instances": 76,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6680-1.jpg"
-        },
-        {
-          "set_num": "75892-1",
-          "name": "McLaren Senna",
+          "set_num": "75895-1",
+          "name": "1974 Porsche 911 Turbo 3.0",
           "year": "2019",
           "theme_id": "601",
-          "parsed_instances": 296,
-          "img_url": "https://cdn.rebrickable.com/media/sets/75892-1.jpg"
+          "parsed_instances": 175,
+          "img_url": "https://cdn.rebrickable.com/media/sets/75895-1.jpg"
         },
         {
-          "set_num": "7632-1",
-          "name": "Crawler Crane",
-          "year": "2009",
-          "theme_id": "56",
-          "parsed_instances": 569,
-          "img_url": "https://cdn.rebrickable.com/media/sets/7632-1.jpg"
+          "set_num": "7733-1",
+          "name": "Truck & Forklift",
+          "year": "2008",
+          "theme_id": "54",
+          "parsed_instances": 357,
+          "img_url": "https://cdn.rebrickable.com/media/sets/7733-1.jpg"
         },
         {
-          "set_num": "7801-1",
-          "name": "Rally Racer",
+          "set_num": "7902-1",
+          "name": "Doctor's Car",
+          "year": "2006",
+          "theme_id": "60",
+          "parsed_instances": 71,
+          "img_url": "https://cdn.rebrickable.com/media/sets/7902-1.jpg"
+        },
+        {
+          "set_num": "8123-1",
+          "name": "Ferrari F1 Racers",
           "year": "2009",
           "theme_id": "112",
-          "parsed_instances": 41,
-          "img_url": "https://cdn.rebrickable.com/media/sets/7801-1.jpg"
+          "parsed_instances": 130,
+          "img_url": "https://cdn.rebrickable.com/media/sets/8123-1.jpg"
         },
         {
-          "set_num": "8134-1",
-          "name": "Night Crusher",
+          "set_num": "8132-1",
+          "name": "Night Driver",
           "year": "2007",
           "theme_id": "112",
-          "parsed_instances": 261,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8134-1.jpg"
+          "parsed_instances": 40,
+          "img_url": "https://cdn.rebrickable.com/media/sets/8132-1.jpg"
         },
         {
-          "set_num": "8193-1",
-          "name": "Blue Bullet",
-          "year": "2010",
+          "set_num": "8151-1",
+          "name": "Adrift Sport",
+          "year": "2008",
           "theme_id": "112",
-          "parsed_instances": 49,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8193-1.jpg"
+          "parsed_instances": 51,
+          "img_url": "https://cdn.rebrickable.com/media/sets/8151-1.jpg"
         },
         {
-          "set_num": "8194-1",
-          "name": "Nitro Muscle",
-          "year": "2010",
-          "theme_id": "112",
-          "parsed_instances": 46,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8194-1.jpg"
-        },
-        {
-          "set_num": "8259-1",
-          "name": "Mini Bulldozer",
-          "year": "2009",
-          "theme_id": "1",
-          "parsed_instances": 139,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8259-1.jpg"
-        },
-        {
-          "set_num": "8260-1",
-          "name": "Tractor",
-          "year": "2009",
-          "theme_id": "1",
-          "parsed_instances": 104,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8260-1.jpg"
-        },
-        {
-          "set_num": "8418-1",
-          "name": "Mini Loader",
+          "set_num": "8643-1",
+          "name": "Power Cruiser",
           "year": "2005",
-          "theme_id": "1",
-          "parsed_instances": 63,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8418-1.jpg"
-        },
-        {
-          "set_num": "8663-1",
-          "name": "Fat Trax",
-          "year": "2006",
           "theme_id": "112",
-          "parsed_instances": 41,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8663-1.jpg"
+          "parsed_instances": 45,
+          "img_url": "https://cdn.rebrickable.com/media/sets/8643-1.jpg"
         },
         {
-          "set_num": "8840-1",
-          "name": "Rally Shock n' Roll Racer",
-          "year": "1991",
+          "set_num": "8832-1",
+          "name": "Roadster",
+          "year": "1988",
           "theme_id": "1",
-          "parsed_instances": 216,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8840-1.jpg"
-        },
-        {
-          "set_num": "8848-1",
-          "name": "Power Truck",
-          "year": "1981",
-          "theme_id": "4",
-          "parsed_instances": 388,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8848-1.jpg"
-        },
-        {
-          "set_num": "9094-1",
-          "name": "Star Striker",
-          "year": "2012",
-          "theme_id": "112",
-          "parsed_instances": 83,
-          "img_url": "https://cdn.rebrickable.com/media/sets/9094-1.jpg"
+          "parsed_instances": 239,
+          "img_url": "https://cdn.rebrickable.com/media/sets/8832-1.jpg"
         }
       ],
       "aircraft_space": [
         {
-          "set_num": "1702-1",
-          "name": "Fire Fighter 4 x 4",
-          "year": "1994",
-          "theme_id": "67",
-          "parsed_instances": 63,
-          "img_url": "https://cdn.rebrickable.com/media/sets/1702-1.jpg"
+          "set_num": "40335-1",
+          "name": "Space Rocket Ride",
+          "year": "2019",
+          "theme_id": "576",
+          "parsed_instances": 155,
+          "img_url": "https://cdn.rebrickable.com/media/sets/40335-1.jpg"
         },
         {
-          "set_num": "3178-1",
-          "name": "Seaplane",
-          "year": "2010",
-          "theme_id": "59",
-          "parsed_instances": 107,
-          "img_url": "https://cdn.rebrickable.com/media/sets/3178-1.jpg"
+          "set_num": "42044-1",
+          "name": "Display Team Jet",
+          "year": "2016",
+          "theme_id": "1",
+          "parsed_instances": 135,
+          "img_url": "https://cdn.rebrickable.com/media/sets/42044-1.jpg"
         },
         {
-          "set_num": "358-1",
-          "name": "Rocket Base",
-          "year": "1973",
-          "theme_id": "422",
-          "parsed_instances": 285,
-          "img_url": "https://cdn.rebrickable.com/media/sets/358-1.jpg"
-        },
-        {
-          "set_num": "4487-1",
-          "name": "Jedi Starfighter & Slave I",
+          "set_num": "4488-1",
+          "name": "Millennium Falcon",
           "year": "2003",
           "theme_id": "158",
-          "parsed_instances": 49,
-          "img_url": "https://cdn.rebrickable.com/media/sets/4487-1.jpg"
-        },
-        {
-          "set_num": "5982-1",
-          "name": "Smash 'n' Grab",
-          "year": "2010",
-          "theme_id": "141",
-          "parsed_instances": 167,
-          "img_url": "https://cdn.rebrickable.com/media/sets/5982-1.jpg"
-        },
-        {
-          "set_num": "6346-1",
-          "name": "Shuttle Launching Crew",
-          "year": "1992",
-          "theme_id": "67",
-          "parsed_instances": 542,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6346-1.jpg"
-        },
-        {
-          "set_num": "6482-1",
-          "name": "Rescue Helicopter",
-          "year": "1989",
-          "theme_id": "67",
-          "parsed_instances": 218,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6482-1.jpg"
-        },
-        {
-          "set_num": "6626-1",
-          "name": "Rescue Helicopter",
-          "year": "1981",
-          "theme_id": "67",
-          "parsed_instances": 36,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6626-1.jpg"
-        },
-        {
-          "set_num": "6781-1",
-          "name": "SP-Striker",
-          "year": "1989",
-          "theme_id": "139",
-          "parsed_instances": 239,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6781-1.jpg"
-        },
-        {
-          "set_num": "6822-1",
-          "name": "Space Digger",
-          "year": "1981",
-          "theme_id": "130",
-          "parsed_instances": 41,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6822-1.jpg"
-        },
-        {
-          "set_num": "6841-1",
-          "name": "Mineral Detector",
-          "year": "1980",
-          "theme_id": "130",
-          "parsed_instances": 50,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6841-1.jpg"
-        },
-        {
-          "set_num": "6844-1",
-          "name": "Seismologic Vehicle (Sismobile)",
-          "year": "1983",
-          "theme_id": "130",
-          "parsed_instances": 52,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6844-1.jpg"
+          "parsed_instances": 66,
+          "img_url": "https://cdn.rebrickable.com/media/sets/4488-1.jpg"
         },
         {
           "set_num": "6870-1",
@@ -852,305 +463,97 @@
           "img_url": "https://cdn.rebrickable.com/media/sets/6870-1.jpg"
         },
         {
-          "set_num": "6880-1",
-          "name": "Surface Explorer",
-          "year": "1982",
-          "theme_id": "130",
-          "parsed_instances": 79,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6880-1.jpg"
-        },
-        {
-          "set_num": "6886-1",
-          "name": "Galactic Peace Keeper",
-          "year": "1989",
-          "theme_id": "139",
-          "parsed_instances": 137,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6886-1.jpg"
-        },
-        {
-          "set_num": "6893-1",
-          "name": "Orion II Hyperspace",
-          "year": "1987",
-          "theme_id": "132",
-          "parsed_instances": 176,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6893-1.jpg"
-        },
-        {
-          "set_num": "6896-1",
-          "name": "Celestial Forager",
-          "year": "1990",
-          "theme_id": "136",
-          "parsed_instances": 98,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6896-1.jpg"
-        },
-        {
-          "set_num": "6901-1",
-          "name": "Mobile Lab",
-          "year": "1980",
-          "theme_id": "130",
-          "parsed_instances": 153,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6901-1.jpg"
-        },
-        {
-          "set_num": "6955-1",
-          "name": "Space Lock-Up Isolation Base",
-          "year": "1989",
-          "theme_id": "139",
-          "parsed_instances": 260,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6955-1.jpg"
-        },
-        {
-          "set_num": "6984-1",
-          "name": "Galactic Mediator",
-          "year": "1992",
-          "theme_id": "140",
-          "parsed_instances": 400,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6984-1.jpg"
-        },
-        {
-          "set_num": "7150-1",
-          "name": "TIE Fighter & Y-wing",
-          "year": "1999",
-          "theme_id": "158",
-          "parsed_instances": 360,
-          "img_url": "https://cdn.rebrickable.com/media/sets/7150-1.jpg"
-        },
-        {
-          "set_num": "8099-1",
-          "name": "Midi-Scale Imperial Star Destroyer",
-          "year": "2010",
-          "theme_id": "158",
-          "parsed_instances": 418,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8099-1.jpg"
-        },
-        {
-          "set_num": "8202-1",
-          "name": "Blast Off Chopper with Bungee Cord Power!",
+          "set_num": "6919-1",
+          "name": "Planetary Prowler",
           "year": "1998",
-          "theme_id": "3",
-          "parsed_instances": 354,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8202-1.jpg"
+          "theme_id": "134",
+          "parsed_instances": 403,
+          "img_url": "https://cdn.rebrickable.com/media/sets/6919-1.jpg"
         },
         {
-          "set_num": "918-1",
-          "name": "Space Transport",
-          "year": "1979",
-          "theme_id": "130",
-          "parsed_instances": 92,
-          "img_url": "https://cdn.rebrickable.com/media/sets/918-1.jpg"
+          "set_num": "6959-1",
+          "name": "Lunar Launch Site",
+          "year": "1994",
+          "theme_id": "142",
+          "parsed_instances": 414,
+          "img_url": "https://cdn.rebrickable.com/media/sets/6959-1.jpg"
         },
         {
-          "set_num": "9394-1",
-          "name": "Jet Plane",
-          "year": "2012",
-          "theme_id": "1",
-          "parsed_instances": 508,
-          "img_url": "https://cdn.rebrickable.com/media/sets/9394-1.jpg"
+          "set_num": "6966-1",
+          "name": "Jedi Starfighter - Mini",
+          "year": "2005",
+          "theme_id": "158",
+          "parsed_instances": 39,
+          "img_url": "https://cdn.rebrickable.com/media/sets/6966-1.jpg"
+        },
+        {
+          "set_num": "7903-1",
+          "name": "Rescue Helicopter",
+          "year": "2006",
+          "theme_id": "60",
+          "parsed_instances": 265,
+          "img_url": "https://cdn.rebrickable.com/media/sets/7903-1.jpg"
         }
       ],
       "architecture": [
         {
-          "set_num": "1210-2",
-          "name": "Small Store Set",
-          "year": "1955",
-          "theme_id": "372",
-          "parsed_instances": 120,
-          "img_url": "https://cdn.rebrickable.com/media/sets/1210-2.jpg"
-        },
-        {
-          "set_num": "21013-1",
-          "name": "Big Ben",
-          "year": "2012",
+          "set_num": "21009-1",
+          "name": "Farnsworth House",
+          "year": "2011",
           "theme_id": "252",
-          "parsed_instances": 238,
-          "img_url": "https://cdn.rebrickable.com/media/sets/21013-1.jpg"
+          "parsed_instances": 443,
+          "img_url": "https://cdn.rebrickable.com/media/sets/21009-1.jpg"
         },
         {
-          "set_num": "21016-1",
-          "name": "Sungnyemun",
-          "year": "2012",
-          "theme_id": "252",
-          "parsed_instances": 325,
-          "img_url": "https://cdn.rebrickable.com/media/sets/21016-1.jpg"
-        },
-        {
-          "set_num": "21018-1",
-          "name": "United Nations Headquarters",
-          "year": "2013",
-          "theme_id": "252",
-          "parsed_instances": 423,
-          "img_url": "https://cdn.rebrickable.com/media/sets/21018-1.jpg"
-        },
-        {
-          "set_num": "21022-1",
-          "name": "Lincoln Memorial",
-          "year": "2015",
-          "theme_id": "252",
-          "parsed_instances": 261,
-          "img_url": "https://cdn.rebrickable.com/media/sets/21022-1.jpg"
-        },
-        {
-          "set_num": "21041-1",
-          "name": "Great Wall of China",
-          "year": "2018",
-          "theme_id": "252",
-          "parsed_instances": 515,
-          "img_url": "https://cdn.rebrickable.com/media/sets/21041-1.jpg"
-        },
-        {
-          "set_num": "31009-1",
-          "name": "Small Cottage",
-          "year": "2013",
-          "theme_id": "672",
-          "parsed_instances": 260,
-          "img_url": "https://cdn.rebrickable.com/media/sets/31009-1.jpg"
-        },
-        {
-          "set_num": "3187-1",
-          "name": "Butterfly Beauty Shop",
-          "year": "2012",
-          "theme_id": "494",
-          "parsed_instances": 494,
-          "img_url": "https://cdn.rebrickable.com/media/sets/3187-1.jpg"
-        },
-        {
-          "set_num": "374-1",
-          "name": "Fire Station",
-          "year": "1978",
-          "theme_id": "67",
-          "parsed_instances": 363,
-          "img_url": "https://cdn.rebrickable.com/media/sets/374-1.jpg"
-        },
-        {
-          "set_num": "3796-1",
-          "name": "Small Bakery",
-          "year": "1986",
-          "theme_id": "390",
-          "parsed_instances": 76,
-          "img_url": "https://cdn.rebrickable.com/media/sets/3796-1.jpg"
-        },
-        {
-          "set_num": "3934-1",
-          "name": "Mia's Puppy House",
-          "year": "2012",
-          "theme_id": "494",
-          "parsed_instances": 166,
-          "img_url": "https://cdn.rebrickable.com/media/sets/3934-1.jpg"
-        },
-        {
-          "set_num": "40141-1",
-          "name": "Bricktober Hotel",
-          "year": "2015",
+          "set_num": "40182-1",
+          "name": "Bricktober Fire Station",
+          "year": "2014",
           "theme_id": "157",
-          "parsed_instances": 203,
-          "img_url": "https://cdn.rebrickable.com/media/sets/40141-1.jpg"
+          "parsed_instances": 175,
+          "img_url": "https://cdn.rebrickable.com/media/sets/40182-1.jpg"
         },
         {
-          "set_num": "41092-1",
-          "name": "Stephanie's Pizzeria",
-          "year": "2015",
-          "theme_id": "494",
-          "parsed_instances": 209,
-          "img_url": "https://cdn.rebrickable.com/media/sets/41092-1.jpg"
+          "set_num": "40195-1",
+          "name": "Shell Station",
+          "year": "2014",
+          "theme_id": "598",
+          "parsed_instances": 252,
+          "img_url": "https://cdn.rebrickable.com/media/sets/40195-1.jpg"
         },
         {
-          "set_num": "60101-1",
-          "name": "Airport Cargo Plane",
-          "year": "2016",
-          "theme_id": "53",
-          "parsed_instances": 345,
-          "img_url": "https://cdn.rebrickable.com/media/sets/60101-1.jpg"
-        },
-        {
-          "set_num": "6073-1",
-          "name": "Knight's Castle",
-          "year": "1984",
-          "theme_id": "187",
-          "parsed_instances": 581,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6073-1.jpg"
-        },
-        {
-          "set_num": "6102-1",
-          "name": "Castle Mini Figures",
-          "year": "1985",
-          "theme_id": "186",
-          "parsed_instances": 72,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6102-1.jpg"
-        },
-        {
-          "set_num": "6369-1",
-          "name": "Garage",
-          "year": "1985",
+          "set_num": "6363-1",
+          "name": "Auto Service Station",
+          "year": "1980",
           "theme_id": "67",
-          "parsed_instances": 143,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6369-1.jpg"
+          "parsed_instances": 150,
+          "img_url": "https://cdn.rebrickable.com/media/sets/6363-1.jpg"
         },
         {
-          "set_num": "6402-1",
-          "name": "Sidewalk Cafe",
-          "year": "1994",
-          "theme_id": "90",
-          "parsed_instances": 59,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6402-1.jpg"
+          "set_num": "6373-1",
+          "name": "Motorcycle Shop",
+          "year": "1984",
+          "theme_id": "67",
+          "parsed_instances": 304,
+          "img_url": "https://cdn.rebrickable.com/media/sets/6373-1.jpg"
         },
         {
-          "set_num": "6861-2",
-          "name": "Super Model Building Instruction",
-          "year": "1993",
-          "theme_id": "129",
-          "parsed_instances": 189,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6861-2.jpg"
+          "set_num": "7796-1",
+          "name": "House",
+          "year": "2008",
+          "theme_id": "22",
+          "parsed_instances": 56,
+          "img_url": "https://cdn.rebrickable.com/media/sets/7796-1.jpg"
         },
         {
-          "set_num": "894-1",
-          "name": "Mobile Ground Tracking Station",
-          "year": "1979",
-          "theme_id": "130",
-          "parsed_instances": 85,
-          "img_url": "https://cdn.rebrickable.com/media/sets/894-1.jpg"
+          "set_num": "7997-1",
+          "name": "Train Station",
+          "year": "2007",
+          "theme_id": "66",
+          "parsed_instances": 415,
+          "img_url": "https://cdn.rebrickable.com/media/sets/7997-1.jpg"
         }
       ],
       "mechs_creatures": [
-        {
-          "set_num": "30054-1",
-          "name": "AT-ST",
-          "year": "2011",
-          "theme_id": "158",
-          "parsed_instances": 44,
-          "img_url": "https://cdn.rebrickable.com/media/sets/30054-1.jpg"
-        },
-        {
-          "set_num": "30285-1",
-          "name": "Tiger",
-          "year": "2015",
-          "theme_id": "22",
-          "parsed_instances": 102,
-          "img_url": "https://cdn.rebrickable.com/media/sets/30285-1.jpg"
-        },
-        {
-          "set_num": "31088-1",
-          "name": "Deep Sea Creatures",
-          "year": "2019",
-          "theme_id": "672",
-          "parsed_instances": 242,
-          "img_url": "https://cdn.rebrickable.com/media/sets/31088-1.jpg"
-        },
-        {
-          "set_num": "40354-1",
-          "name": "Dragon Dance Guy",
-          "year": "2019",
-          "theme_id": "610",
-          "parsed_instances": 194,
-          "img_url": "https://cdn.rebrickable.com/media/sets/40354-1.jpg"
-        },
-        {
-          "set_num": "40431-1",
-          "name": "BB-8",
-          "year": "2020",
-          "theme_id": "694",
-          "parsed_instances": 169,
-          "img_url": "https://cdn.rebrickable.com/media/sets/40431-1.jpg"
-        },
         {
           "set_num": "4489-1",
           "name": "AT-AT - Mini",
@@ -1160,36 +563,12 @@
           "img_url": "https://cdn.rebrickable.com/media/sets/4489-1.jpg"
         },
         {
-          "set_num": "4495-1",
-          "name": "AT-TE - Mini",
-          "year": "2004",
-          "theme_id": "158",
-          "parsed_instances": 69,
-          "img_url": "https://cdn.rebrickable.com/media/sets/4495-1.jpg"
-        },
-        {
-          "set_num": "5764-1",
-          "name": "Rescue Robot",
-          "year": "2011",
-          "theme_id": "672",
-          "parsed_instances": 145,
-          "img_url": "https://cdn.rebrickable.com/media/sets/5764-1.jpg"
-        },
-        {
           "set_num": "5934-1",
           "name": "Dino Explorer",
           "year": "2000",
           "theme_id": "298",
           "parsed_instances": 115,
           "img_url": "https://cdn.rebrickable.com/media/sets/5934-1.jpg"
-        },
-        {
-          "set_num": "6043-1",
-          "name": "Dragon Defender",
-          "year": "1993",
-          "theme_id": "190",
-          "parsed_instances": 169,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6043-1.jpg"
         },
         {
           "set_num": "6516-1",
@@ -1208,20 +587,12 @@
           "img_url": "https://cdn.rebrickable.com/media/sets/6599-1.jpg"
         },
         {
-          "set_num": "6615-1",
-          "name": "Eagle Stunt Flyer",
-          "year": "1996",
-          "theme_id": "67",
-          "parsed_instances": 81,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6615-1.jpg"
-        },
-        {
-          "set_num": "6679-1",
-          "name": "Dark Shark",
-          "year": "1991",
-          "theme_id": "67",
-          "parsed_instances": 85,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6679-1.jpg"
+          "set_num": "6889-1",
+          "name": "Recon Robot",
+          "year": "1994",
+          "theme_id": "142",
+          "parsed_instances": 194,
+          "img_url": "https://cdn.rebrickable.com/media/sets/6889-1.jpg"
         },
         {
           "set_num": "6951-1",
@@ -1238,41 +609,17 @@
           "theme_id": "158",
           "parsed_instances": 49,
           "img_url": "https://cdn.rebrickable.com/media/sets/7106-1.jpg"
-        },
-        {
-          "set_num": "7269-1",
-          "name": "Scorpion",
-          "year": "2005",
-          "theme_id": "204",
-          "parsed_instances": 37,
-          "img_url": "https://cdn.rebrickable.com/media/sets/7269-1.jpg"
-        },
-        {
-          "set_num": "7657-1",
-          "name": "AT-ST",
-          "year": "2007",
-          "theme_id": "158",
-          "parsed_instances": 269,
-          "img_url": "https://cdn.rebrickable.com/media/sets/7657-1.jpg"
-        },
-        {
-          "set_num": "8182-1",
-          "name": "Monster Crushers",
-          "year": "2009",
-          "theme_id": "112",
-          "parsed_instances": 386,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8182-1.jpg"
-        },
-        {
-          "set_num": "8642-1",
-          "name": "Monster Crusher",
-          "year": "2005",
-          "theme_id": "112",
-          "parsed_instances": 42,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8642-1.jpg"
         }
       ],
       "large_scale_600_plus": [
+        {
+          "set_num": "10174-1",
+          "name": "Imperial AT-ST",
+          "year": "2006",
+          "theme_id": "171",
+          "parsed_instances": 1109,
+          "img_url": "https://cdn.rebrickable.com/media/sets/10174-1.jpg"
+        },
         {
           "set_num": "10175-1",
           "name": "Vader's TIE Advanced",
@@ -1280,14 +627,6 @@
           "theme_id": "171",
           "parsed_instances": 821,
           "img_url": "https://cdn.rebrickable.com/media/sets/10175-1.jpg"
-        },
-        {
-          "set_num": "10214-1",
-          "name": "Tower Bridge",
-          "year": "2010",
-          "theme_id": "673",
-          "parsed_instances": 1645,
-          "img_url": "https://cdn.rebrickable.com/media/sets/10214-1.jpg"
         },
         {
           "set_num": "10240-1",
@@ -1298,140 +637,44 @@
           "img_url": "https://cdn.rebrickable.com/media/sets/10240-1.jpg"
         },
         {
-          "set_num": "10270-1",
-          "name": "Bookshop",
-          "year": "2020",
+          "set_num": "10251-1",
+          "name": "Brick Bank",
+          "year": "2016",
           "theme_id": "155",
-          "parsed_instances": 2539,
-          "img_url": "https://cdn.rebrickable.com/media/sets/10270-1.jpg"
+          "parsed_instances": 2655,
+          "img_url": "https://cdn.rebrickable.com/media/sets/10251-1.jpg"
         },
         {
-          "set_num": "3315-1",
-          "name": "Olivia's House",
-          "year": "2012",
-          "theme_id": "494",
-          "parsed_instances": 825,
-          "img_url": "https://cdn.rebrickable.com/media/sets/3315-1.jpg"
-        },
-        {
-          "set_num": "42000-1",
-          "name": "Grand Prix Racer",
-          "year": "2013",
+          "set_num": "42039-1",
+          "name": "24 Hours Race Car",
+          "year": "2015",
           "theme_id": "1",
-          "parsed_instances": 1377,
-          "img_url": "https://cdn.rebrickable.com/media/sets/42000-1.jpg"
+          "parsed_instances": 1313,
+          "img_url": "https://cdn.rebrickable.com/media/sets/42039-1.jpg"
         },
         {
-          "set_num": "42024-1",
-          "name": "Container Truck",
-          "year": "2014",
+          "set_num": "5540-1",
+          "name": "Formula 1 Racer",
+          "year": "1986",
+          "theme_id": "278",
+          "parsed_instances": 883,
+          "img_url": "https://cdn.rebrickable.com/media/sets/5540-1.jpg"
+        },
+        {
+          "set_num": "6080-1",
+          "name": "King's Castle",
+          "year": "1984",
+          "theme_id": "199",
+          "parsed_instances": 844,
+          "img_url": "https://cdn.rebrickable.com/media/sets/6080-1.jpg"
+        },
+        {
+          "set_num": "8289-1",
+          "name": "Fire Truck",
+          "year": "2006",
           "theme_id": "1",
-          "parsed_instances": 958,
-          "img_url": "https://cdn.rebrickable.com/media/sets/42024-1.jpg"
-        },
-        {
-          "set_num": "42049-1",
-          "name": "Mine Loader",
-          "year": "2016",
-          "theme_id": "1",
-          "parsed_instances": 667,
-          "img_url": "https://cdn.rebrickable.com/media/sets/42049-1.jpg"
-        },
-        {
-          "set_num": "42052-1",
-          "name": "Heavy Lift Helicopter",
-          "year": "2016",
-          "theme_id": "1",
-          "parsed_instances": 1742,
-          "img_url": "https://cdn.rebrickable.com/media/sets/42052-1.jpg"
-        },
-        {
-          "set_num": "42124-1",
-          "name": "Off-Road Buggy",
-          "year": "2021",
-          "theme_id": "1",
-          "parsed_instances": 2073,
-          "img_url": "https://cdn.rebrickable.com/media/sets/42124-1.jpg"
-        },
-        {
-          "set_num": "6399-1",
-          "name": "Airport Shuttle",
-          "year": "1990",
-          "theme_id": "67",
-          "parsed_instances": 788,
-          "img_url": "https://cdn.rebrickable.com/media/sets/6399-1.jpg"
-        },
-        {
-          "set_num": "70814-1",
-          "name": "Emmet's Construct-o-Mech",
-          "year": "2014",
-          "theme_id": "578",
-          "parsed_instances": 832,
-          "img_url": "https://cdn.rebrickable.com/media/sets/70814-1.jpg"
-        },
-        {
-          "set_num": "70816-1",
-          "name": "Benny's Spaceship, Spaceship, SPACESHIP!",
-          "year": "2014",
-          "theme_id": "578",
-          "parsed_instances": 1325,
-          "img_url": "https://cdn.rebrickable.com/media/sets/70816-1.jpg"
-        },
-        {
-          "set_num": "75253-1",
-          "name": "Droid Commander",
-          "year": "2019",
-          "theme_id": "158",
-          "parsed_instances": 984,
-          "img_url": "https://cdn.rebrickable.com/media/sets/75253-1.jpg"
-        },
-        {
-          "set_num": "7637-1",
-          "name": "Farm",
-          "year": "2009",
-          "theme_id": "57",
-          "parsed_instances": 656,
-          "img_url": "https://cdn.rebrickable.com/media/sets/7637-1.jpg"
-        },
-        {
-          "set_num": "8154-1",
-          "name": "Brick Street Customs",
-          "year": "2008",
-          "theme_id": "112",
-          "parsed_instances": 993,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8154-1.jpg"
-        },
-        {
-          "set_num": "8245-1",
-          "name": "Robot's Revenge",
-          "year": "1998",
-          "theme_id": "3",
-          "parsed_instances": 1174,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8245-1.jpg"
-        },
-        {
-          "set_num": "8275-1",
-          "name": "Motorized Bulldozer",
-          "year": "2007",
-          "theme_id": "1",
-          "parsed_instances": 1210,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8275-1.jpg"
-        },
-        {
-          "set_num": "8855-1",
-          "name": "Prop Plane",
-          "year": "1988",
-          "theme_id": "1",
-          "parsed_instances": 663,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8855-1.jpg"
-        },
-        {
-          "set_num": "8859-1",
-          "name": "Tractor",
-          "year": "1981",
-          "theme_id": "4",
-          "parsed_instances": 695,
-          "img_url": "https://cdn.rebrickable.com/media/sets/8859-1.jpg"
+          "parsed_instances": 914,
+          "img_url": "https://cdn.rebrickable.com/media/sets/8289-1.jpg"
         }
       ]
     },
@@ -1519,19 +762,19 @@
     ]
   },
   "track_quotas": {
-    "T1_T2_shared_cases": 100,
+    "T1_T2_shared_cases": 32,
     "T3_real_world_cases": 80,
-    "T4_unseen_ldraw_parts": 53,
+    "T4_unseen_ldraw_parts": 15,
     "T4_unseen_external_meshes": 40,
-    "T4_zero_shot_assembly_cases": 60,
-    "T5_simplification_cases": 100,
-    "T5_localized_edit_cases": 100,
+    "T4_zero_shot_assembly_cases": 32,
+    "T5_simplification_cases": 64,
+    "T5_localized_edit_cases": 96,
     "T6_free_generation_seeds": 64,
     "T6_scale_buckets": {
-      "small_lt_200": 50,
-      "medium_200_600": 50,
-      "large_600_2000_plus": 20
+      "small_lt_200": 16,
+      "medium_200_600": 16,
+      "large_600_2000_plus": 8
     }
   },
-  "manifest_sha256": "73057346e5bbb97d35870c168f11f3b7d534fac6d33aa6104c915ecb32d51986"
+  "manifest_sha256": "67aea6d9c92e0ede7e1d673f296c348d43923c49e2c652c01a5acad943693482"
 }

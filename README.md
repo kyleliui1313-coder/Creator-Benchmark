@@ -32,11 +32,10 @@
 
 - **[docs/BENCHMARK_SPEC.md](docs/BENCHMARK_SPEC.md)**：CreatorBench v1.0 完整数学定义、门控公式、防作弊机制、样本分层与阶段验收标准
 - **[docs/SUBMISSION_PROTOCOL.md](docs/SUBMISSION_PROTOCOL.md)**：模型预测输出格式规范、数据锁校验规则与打分报告 Schema
-- **[splits/splits_lock.json](splits/splits_lock.json)**：已完整冻结（`frozen_v1.0`）的零泄漏测试集锁文件：
-  - **120 套官方 OMR 留出套装**（车辆 35 / 航空航天 25 / 建筑 20 / 机甲生物 20 / 600–2,500+ 千件压测 20），剩余 **1,253 套** 经 `ZeroLeakageGuard` 验证零重叠可用于训练；
+- **[splits/splits_lock.json](splits/splits_lock.json)**：已完整冻结（`frozen_v1.0`）的轻量零泄漏测试集锁文件：
+  - **40 套精选官方 OMR 留出套装（仅占 2.91%）**（车辆 10 / 航空航天 8 / 建筑 7 / 机甲生物 7 / 600–2,655 件千件压测 8），保留 **1,333 套（97.09%）** 经 `ZeroLeakageGuard` 验证零重叠用于训练；
   - **80 张 T3 现实世界物体 `640×640` 真实照片**（含 **20 例人类盲测校准子集**），已直接内置于 [`assets/t3_real_world/`](assets/t3_real_world/) 并全部按 SHA-256 锁定，来源/协议清单见 [`splits/t3_real_world_manifest.json`](splits/t3_real_world_manifest.json)；
-  - **53 个留出未见几何 LDraw `.dat` 零件（T4 Set-L）**，与 1,253 套训练集 **0 重叠**；
-  - **40 个程序化非 LDraw 外部 `.stl` 零件（T4 Set-X）**，全部按 SHA-256 锁定并附带精确功能接触锚点真值。
+  - **15 个 OMR 零重叠未见几何 LDraw `.dat` 零件（T4 Set-L）** + **40 个程序化非 LDraw 外部 `.stl` 零件（T4 Set-X）**（合计 55 个零样本未见件，与 1,333 套训练集 **0 重叠**，Stage 0 还可自由从非 OMR 的 8,000+ 官方 LDraw 库追加单件探针且不占用任何 OMR 套装）。
 - **[creator_bench/](creator_bench/)**：确定性评测核心库：
   - 几何对齐、对称感知 Hungarian 匹配、0.05 mm 物理门控、T1–T6 指标计算、Scorecard 回归对比
   - `ldraw.py`：完整递归 `.ldr/.mpd` 解析与导出（保留精确颜色码、`color 16` 跨子模型继承与任意连续 $3\times 3$ 旋转矩阵）
@@ -44,9 +43,9 @@
   - `generators/`：T4 Set-X 40 件非 LDraw `.stl` 生成器、T5-A 无损结构冗余拆分生成器、T5-B 局部可控缺陷注入器
 - **[scripts/](scripts/)**：
   - `build_splits_lock.py`：从官方 OMR 索引与 T3/T4 清单可复现构建与冻结 `splits_lock.json`
-  - `fetch_benchmark_cases.py`：一键拉取 120 套锁定的 OMR 留出 `.mpd`、导出 40 件 T4 `.stl` 并自动生成 T5-A / T5-B `.ldr` 评测对
+  - `fetch_benchmark_cases.py`：一键拉取 40 套锁定的 OMR 留出 `.mpd`、导出 40 件 T4 `.stl` 并自动扩增生成 ~60 例 T5-A / 96 例 T5-B `.ldr` 评测对
   - `fetch_t3_images.py`：校验（或按需重拉）全部 80 张 `640×640` T3 现实照片的 SHA-256 完整性
-  - `render_t1_t2_views.py`：为 120 套锁定 OMR 模型批量生成标准 4 视角 `640×640` 渲染图（支持 `ldview` 真实网格渲染或 `rebrickable` 参考图拉取）
+  - `render_t1_t2_views.py`：为 40 套锁定 OMR 模型批量生成标准 4 视角 `640×640` 渲染图（支持 `ldview` 真实网格渲染或 `rebrickable` 参考图拉取）
 - **[tests/](tests/)**：T1–T6 核心指标、门控防作弊、LDraw 解析往返、T3 80 张真图哈希锁、T4/T5 生成器与锁文件 SHA-256 单元测试
 
 ---
@@ -64,7 +63,7 @@ python3 scripts/fetch_t3_images.py --verify-only
 # 3. 导出 40 个 T4 Set-X 非 LDraw 外部 .stl 零件及真值接触锚点清单
 python3 -m creator_bench.cli export-t4-stl data/t4_external_stl
 
-# 4. 一键在本地物化 120 套锁定 OMR 留出模型 + T5-A/T5-B 评测对（输出至 gitignored 的 data/）
+# 4. 一键在本地物化 40 套锁定 OMR 留出模型 + T5-A/T5-B 多变体评测对（输出至 gitignored 的 data/）
 python3 scripts/fetch_benchmark_cases.py --lock splits/splits_lock.json --out data/
 
 # 5. 生成 T1/T2 的 640x640 视角图（本地有 LDView 零件库用 ldview，快速预览可用 rebrickable）

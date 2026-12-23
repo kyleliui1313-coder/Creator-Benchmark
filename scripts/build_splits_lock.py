@@ -39,13 +39,20 @@ _NON_STRUCTURAL_PREFIXES = (
 _PURE_GEOM_DAT_RE = re.compile(r"^\d{3,6}[a-z]?\.dat$")
 
 
+def _has_word(text: str, words: tuple[str, ...]) -> bool:
+    return any(re.search(rf"\b{re.escape(w)}\b", text) for w in words)
+
+
 def classify_omr_set(s: Dict[str, Any]) -> str:
     n = (s.get("name") or "").lower()
     tid = str(s.get("theme_id") or "")
+    # Exclude BrickHeadz / seasonal figures from structural vehicle/building pools
+    if tid in {"610", "577", "504"}:
+        return "other"
     # 1. Architecture / Buildings (check before vehicles so "Fire Station" / "Holiday Home" go here)
-    if tid in {"252", "155", "156", "246", "608"} or any(
-        k in n
-        for k in (
+    if tid in {"252", "155", "156", "608"} or _has_word(
+        n,
+        (
             "house", "home", "cottage", "cabin", "building", "tower", "bridge",
             "castle", "cafe", "shop", "store", "station", "palace", "cathedral",
             "hotel", "museum", "cinema", "bank", "villa", "landmark", "taj mahal",
@@ -53,48 +60,53 @@ def classify_omr_set(s: Dict[str, Any]) -> str:
             "town hall", "garage", "bakery", "hospital", "school", "restaurant",
             "diner", "lighthouse", "windmill", "temple", "pyramid", "fort",
             "headquarters", "airport", "harbor", "harbour", "barn", "farm",
-            "pizzeria", "market", "square", "palace", "library",
-        )
+            "pizzeria", "market", "library",
+        ),
     ):
         return "architecture"
     # 2. Mechs / Creatures / Droids
-    if any(
-        k in n
-        for k in (
-            "mech", "robot", "droid", "dragon", "dinosaur", "dino", "creature",
-            "monster", "tiger", "lion", "shark", "bird", "spider", "scorpion",
-            "walker", "at-st", "at-at", "at-te", "exosuit", "titan", "bionicle",
-            "hero factory", "r2-d2", "bb-8", "t-rex", "raptor", "owl", "eagle",
-        )
+    if _has_word(
+        n,
+        (
+            "mech", "robot", "robots", "droid", "dragon", "dinosaur", "dino",
+            "creature", "creatures", "monster", "tiger", "lion", "shark", "bird",
+            "spider", "scorpion", "walker", "at-st", "at-at", "at-te", "exosuit",
+            "titan", "bionicle", "hero factory", "r2-d2", "bb-8", "t-rex",
+            "raptor", "owl", "eagle",
+        ),
     ):
         return "mechs_creatures"
     # 3. Aircraft / Space
-    if tid in {
-        "126", "130", "131", "132", "133", "134", "135", "136", "137", "138",
-        "139", "140", "141", "142", "143", "144",
-    } or any(
-        k in n
-        for k in (
-            "plane", "aircraft", "jet", "helicopter", "chopper", "fighter",
-            "wing", "shuttle", "rocket", "spaceship", "starfighter", "falcon",
-            "republic attack cruiser", "jedi cruiser", "star destroyer", "lunar",
-            "mars", "satellite", "glider", "biplane", "bomber", "interceptor",
-            "tie ", "starship", "orbiter",
+    if (
+        tid in {
+            "126", "130", "131", "132", "133", "134", "135", "136", "137", "138",
+            "139", "140", "141", "142", "143", "144",
+        }
+        or _has_word(
+            n,
+            (
+                "plane", "aeroplane", "airplane", "aircraft", "jet", "helicopter",
+                "chopper", "wing", "x-wing", "y-wing", "a-wing", "shuttle",
+                "rocket", "spaceship", "starfighter", "falcon", "star destroyer",
+                "lunar", "mars", "satellite", "glider", "biplane", "bomber",
+                "interceptor", "tie", "starship", "orbiter",
+            ),
         )
-    ):
+    ) and "fire" not in n and "flame" not in n:
         return "aircraft_space"
     # 4. Vehicles (cars, racers, trucks, buses, heavy road vehicles)
-    if tid in {"601", "112", "590"} or any(
-        k in n
-        for k in (
-            "car", "truck", "racer", "racing", "ferrari", "porsche", "bugatti",
-            "lamborghini", "mclaren", "ford", "chevrolet", "audi", "mercedes",
-            "bmw", "dodge", "jeep", "van", "bus", "taxi", "ambulance",
-            "fire engine", "pickup", "suv", "roadster", "coupe", "convertible",
-            "formula", "f1", "dragster", "buggy", "tractor", "excavator",
-            "bulldozer", "crane", "loader", "hauler", "motorcycle", "camper",
-            "jeep", "rally", "gt", "turbo", "speedster", "off-roader", "tipper",
-        )
+    if tid in {"601", "112", "590"} or _has_word(
+        n,
+        (
+            "car", "cars", "truck", "trucks", "racer", "racers", "racing",
+            "ferrari", "porsche", "bugatti", "lamborghini", "mclaren", "ford",
+            "chevrolet", "audi", "mercedes", "bmw", "dodge", "jeep", "van",
+            "bus", "taxi", "ambulance", "fire engine", "pickup", "suv",
+            "roadster", "coupe", "convertible", "formula", "f1", "dragster",
+            "buggy", "tractor", "excavator", "bulldozer", "crane", "loader",
+            "hauler", "motorcycle", "camper", "rally", "gt", "turbo",
+            "speedster", "off-roader", "tipper",
+        ),
     ):
         return "vehicles"
     return "other"
@@ -151,14 +163,14 @@ def build_lock(index_path: Path, out_path: Path, seed: int = 20261223) -> Dict[s
                 lg_buckets[cat].append(s)
 
     heldout: Dict[str, List[Dict[str, Any]]] = {
-        "vehicles": _stratified_sample(sm_buckets["vehicles"], 35, rng),
-        "aircraft_space": _stratified_sample(sm_buckets["aircraft_space"], 25, rng),
-        "architecture": _stratified_sample(sm_buckets["architecture"], 20, rng),
-        "mechs_creatures": _stratified_sample(sm_buckets["mechs_creatures"], 20, rng),
+        "vehicles": _stratified_sample(sm_buckets["vehicles"], 10, rng),
+        "aircraft_space": _stratified_sample(sm_buckets["aircraft_space"], 8, rng),
+        "architecture": _stratified_sample(sm_buckets["architecture"], 7, rng),
+        "mechs_creatures": _stratified_sample(sm_buckets["mechs_creatures"], 7, rng),
     }
-    # 20 large-scale sets stratified across all 4 categories (7 veh, 5 arch, 5 air, 3 mech)
+    # 8 large-scale sets stratified across all 4 categories (3 veh, 2 arch, 2 air, 1 mech)
     large_selected: List[Dict[str, Any]] = []
-    for cat, q in (("vehicles", 7), ("architecture", 5), ("aircraft_space", 5), ("mechs_creatures", 3)):
+    for cat, q in (("vehicles", 3), ("architecture", 2), ("aircraft_space", 2), ("mechs_creatures", 1)):
         large_selected.extend(_stratified_sample(lg_buckets[cat], q, rng))
     heldout["large_scale_600_plus"] = sorted(large_selected, key=lambda x: str(x["set_num"]))
 
@@ -179,7 +191,7 @@ def build_lock(index_path: Path, out_path: Path, seed: int = 20261223) -> Dict[s
             for p in s.get("parts", []):
                 heldout_part_freq[p] = heldout_part_freq.get(p, 0) + 1
 
-    # Select 80 pure geometric LDraw .dat parts appearing in held-out sets with ZERO training occurrences
+    # Select pure geometric LDraw .dat parts appearing in held-out sets with ZERO training occurrences
     zero_leak_candidates = []
     for part_id, h_cnt in heldout_part_freq.items():
         if train_part_freq.get(part_id, 0) != 0:
@@ -219,6 +231,7 @@ def build_lock(index_path: Path, out_path: Path, seed: int = 20261223) -> Dict[s
         "corpus_summary": {
             "total_omr_sets_indexed": len(all_sets),
             "heldout_omr_sets_count": len(heldout_set_nums),
+            "heldout_omr_ratio_pct": round(100.0 * len(heldout_set_nums) / max(1, len(all_sets)), 2),
             "clean_training_omr_sets_count": len(train_sets),
             "t3_real_world_images_count": len(t3_hashes),
             "t4_unseen_ldraw_parts_count": len(excluded_ldraw_parts),
@@ -264,18 +277,18 @@ def build_lock(index_path: Path, out_path: Path, seed: int = 20261223) -> Dict[s
             "heldout_real_world_image_hashes": t3_hashes,
         },
         "track_quotas": {
-            "T1_T2_shared_cases": 100,
-            "T3_real_world_cases": 80,
+            "T1_T2_shared_cases": 32,
+            "T3_real_world_cases": len(t3_hashes),
             "T4_unseen_ldraw_parts": len(excluded_ldraw_parts),
             "T4_unseen_external_meshes": len(ext_hashes),
-            "T4_zero_shot_assembly_cases": 60,
-            "T5_simplification_cases": 100,
-            "T5_localized_edit_cases": 100,
+            "T4_zero_shot_assembly_cases": 32,
+            "T5_simplification_cases": 64,
+            "T5_localized_edit_cases": 96,
             "T6_free_generation_seeds": 64,
             "T6_scale_buckets": {
-                "small_lt_200": 50,
-                "medium_200_600": 50,
-                "large_600_2000_plus": 20,
+                "small_lt_200": 16,
+                "medium_200_600": 16,
+                "large_600_2000_plus": 8,
             },
         },
     }
