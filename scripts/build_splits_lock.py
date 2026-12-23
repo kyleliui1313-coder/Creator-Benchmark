@@ -202,6 +202,13 @@ def build_lock(index_path: Path, out_path: Path, seed: int = 20261223) -> Dict[s
         for a in ext_assets
     ]
 
+    # Load frozen T3 real-world 640x640 image hashes if manifest exists
+    t3_manifest_path = REPO_ROOT / "splits" / "t3_real_world_manifest.json"
+    t3_hashes: List[str] = []
+    if t3_manifest_path.exists():
+        t3_data = json.loads(t3_manifest_path.read_text(encoding="utf-8"))
+        t3_hashes = [str(it["sha256"]) for it in t3_data.get("items", [])]
+
     lock_data: Dict[str, Any] = {
         "schema_version": "1.0.0",
         "benchmark_name": "CreatorBench",
@@ -213,6 +220,7 @@ def build_lock(index_path: Path, out_path: Path, seed: int = 20261223) -> Dict[s
             "total_omr_sets_indexed": len(all_sets),
             "heldout_omr_sets_count": len(heldout_set_nums),
             "clean_training_omr_sets_count": len(train_sets),
+            "t3_real_world_images_count": len(t3_hashes),
             "t4_unseen_ldraw_parts_count": len(excluded_ldraw_parts),
             "t4_unseen_external_meshes_count": len(ext_hashes),
             "training_overlap_verified_zero": True,
@@ -247,12 +255,13 @@ def build_lock(index_path: Path, out_path: Path, seed: int = 20261223) -> Dict[s
                         "year": s.get("year"),
                         "theme_id": s.get("theme_id"),
                         "parsed_instances": int(s["parsed_instances"]),
+                        "img_url": str(s.get("img_url") or ""),
                     }
                     for s in items
                 ]
                 for bucket, items in heldout.items()
             },
-            "heldout_real_world_image_hashes": [],
+            "heldout_real_world_image_hashes": t3_hashes,
         },
         "track_quotas": {
             "T1_T2_shared_cases": 100,

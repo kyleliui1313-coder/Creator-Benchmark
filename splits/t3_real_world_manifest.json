@@ -1,0 +1,1460 @@
+{
+  "schema_version": "1.0.0",
+  "track": "T3_real_world",
+  "resolution": [
+    640,
+    640
+  ],
+  "format": "WEBP",
+  "total_images": 80,
+  "human_calibration_count": 20,
+  "category_counts": {
+    "vehicles": 25,
+    "aircraft_space": 15,
+    "architecture": 15,
+    "creatures_robots": 15,
+    "everyday_objects": 10
+  },
+  "items": [
+    {
+      "id": "t3_01_ferrari_488",
+      "category": "vehicles",
+      "subject": "ferrari_488",
+      "wikipedia_title": "Ferrari 488",
+      "commons_file": "File:2018_Ferrari_488_GTB_Spider_S-A_3.9_Front.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/2018_Ferrari_488_GTB_Spider_S-A_3.9_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2018_Ferrari_488_GTB_Spider_S-A_3.9_Front.jpg/960px-2018_Ferrari_488_GTB_Spider_S-A_3.9_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_01_ferrari_488.webp",
+      "sha256": "7a58611bb8f1d94ce2589104a3375071d8d9843539dc2b41e9b461169f6237cb",
+      "size_bytes": 47886,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_02_porsche_911",
+      "category": "vehicles",
+      "subject": "porsche_911",
+      "wikipedia_title": "Porsche 911",
+      "commons_file": "File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg/960px-Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_02_porsche_911.webp",
+      "sha256": "4c965dc65ae6c3ca42a1c6505ac1c68da46f1bc11c69502f8475c74655a869fb",
+      "size_bytes": 49242,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_03_vw_beetle",
+      "category": "vehicles",
+      "subject": "vw_beetle",
+      "wikipedia_title": "Volkswagen Beetle",
+      "commons_file": "File:VW_Käfer_Baujahr_1966.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/VW_K%C3%A4fer_Baujahr_1966.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/VW_K%C3%A4fer_Baujahr_1966.jpg/960px-VW_K%C3%A4fer_Baujahr_1966.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_03_vw_beetle.webp",
+      "sha256": "e30bcfb43173a14fe827b56d5ec0892f59d33d8aeeda6d3cba148fa02d8ffd55",
+      "size_bytes": 87986,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_04_ford_mustang",
+      "category": "vehicles",
+      "subject": "ford_mustang",
+      "wikipedia_title": "Ford Mustang",
+      "commons_file": "File:Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg/960px-Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_04_ford_mustang.webp",
+      "sha256": "9936bda82b871f1f01be9ba1b4047b013da84a1dbd388c08c6aa04b8911f87c9",
+      "size_bytes": 64708,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_05_lamborghini_aventador",
+      "category": "vehicles",
+      "subject": "lamborghini_aventador",
+      "wikipedia_title": "Lamborghini Aventador",
+      "commons_file": "File:Lamborghini_Aventador_S_(44554).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Lamborghini_Aventador_S_%2844554%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Lamborghini_Aventador_S_%2844554%29.jpg/960px-Lamborghini_Aventador_S_%2844554%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_05_lamborghini_aventador.webp",
+      "sha256": "26956b5c4b98dcbd6aeaebc1abef6ca6641cbc17a0612895c105a83c6cfdf129",
+      "size_bytes": 76600,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_06_ford_f150",
+      "category": "vehicles",
+      "subject": "ford_f150",
+      "wikipedia_title": "Ford F-Series",
+      "commons_file": "File:2018_Ford_F-150_XLT_Crew_Cab,_front_11.10.19.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/2018_Ford_F-150_XLT_Crew_Cab%2C_front_11.10.19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2018_Ford_F-150_XLT_Crew_Cab%2C_front_11.10.19.jpg/960px-2018_Ford_F-150_XLT_Crew_Cab%2C_front_11.10.19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_06_ford_f150.webp",
+      "sha256": "7656ccaea0d3ebdca50b05b4298fa8a5aaf15b91fc3251c805040973e10a16cf",
+      "size_bytes": 63064,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_07_jeep_wrangler",
+      "category": "vehicles",
+      "subject": "jeep_wrangler",
+      "wikipedia_title": "Jeep Wrangler",
+      "commons_file": "File:2018_Jeep_Wrangler_Sahara_Unlimited_Multijet_2.1_Front.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/2018_Jeep_Wrangler_Sahara_Unlimited_Multijet_2.1_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2018_Jeep_Wrangler_Sahara_Unlimited_Multijet_2.1_Front.jpg/960px-2018_Jeep_Wrangler_Sahara_Unlimited_Multijet_2.1_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_07_jeep_wrangler.webp",
+      "sha256": "4bf4b481a361b12e8ebff7604707ff8b9bad17bdb3e69ea554cf0204565d5e97",
+      "size_bytes": 57352,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_08_fire_engine",
+      "category": "vehicles",
+      "subject": "fire_engine",
+      "wikipedia_title": "Fire engine",
+      "commons_file": "File:Dublin_Fire_Brigade_Pump_Ladder_D32.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Dublin_Fire_Brigade_Pump_Ladder_D32.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Dublin_Fire_Brigade_Pump_Ladder_D32.jpg/960px-Dublin_Fire_Brigade_Pump_Ladder_D32.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 2.0",
+      "file": "assets/t3_real_world/t3_08_fire_engine.webp",
+      "sha256": "e8bcf9209f1cd1f38929da68a400f5284bc2400d6fb40b9d93bee6f3a51f5dde",
+      "size_bytes": 82208,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_09_london_bus",
+      "category": "vehicles",
+      "subject": "london_bus",
+      "wikipedia_title": "AEC Routemaster",
+      "commons_file": "File:RM8_AEC_Routemaster.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/RM8_AEC_Routemaster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/RM8_AEC_Routemaster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_09_london_bus.webp",
+      "sha256": "9829c4bf7c5c9e3f3d8e1d227a116bead2aced76dbc5e6df8ddc54a55785780a",
+      "size_bytes": 74816,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_10_school_bus",
+      "category": "vehicles",
+      "subject": "school_bus",
+      "wikipedia_title": "School bus",
+      "commons_file": "File:IC_CE_school_bus_(shortened_chassis).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/IC_CE_school_bus_%28shortened_chassis%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/IC_CE_school_bus_%28shortened_chassis%29.jpg/960px-IC_CE_school_bus_%28shortened_chassis%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 2.0",
+      "file": "assets/t3_real_world/t3_10_school_bus.webp",
+      "sha256": "0037f04bf70e98f30f87e52386f885dbca079f4f3614beeb6c0dab1391209edd",
+      "size_bytes": 96920,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_11_haul_truck",
+      "category": "vehicles",
+      "subject": "haul_truck",
+      "wikipedia_title": "Haul truck",
+      "commons_file": "File:Liebherr_t282_1.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Liebherr_t282_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Liebherr_t282_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_11_haul_truck.webp",
+      "sha256": "a3568b33a072151c7c93d5d114c7804ed249c8eda727276aeb40aa1d3d504500",
+      "size_bytes": 75126,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_12_excavator",
+      "category": "vehicles",
+      "subject": "excavator",
+      "wikipedia_title": "Excavator",
+      "commons_file": "File:Excavator_Postiguet_Beach_2.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Excavator_Postiguet_Beach_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Excavator_Postiguet_Beach_2.jpg/960px-Excavator_Postiguet_Beach_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_12_excavator.webp",
+      "sha256": "ee2e6490fc94a82aafa62954c6c485e8a71de12173ae8ee4b1b6f056b859bc0a",
+      "size_bytes": 54700,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_13_tractor",
+      "category": "vehicles",
+      "subject": "tractor",
+      "wikipedia_title": "Tractor",
+      "commons_file": "File:Ford_8N.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Ford_8N.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Ford_8N.jpg/960px-Ford_8N.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY 2.0",
+      "file": "assets/t3_real_world/t3_13_tractor.webp",
+      "sha256": "bedb0e25dbaa2612e9c842fbf7c33e1150c4beccf60ab8aa6ab3775ab3b86296",
+      "size_bytes": 98834,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_14_bulldozer",
+      "category": "vehicles",
+      "subject": "bulldozer",
+      "wikipedia_title": "Bulldozer",
+      "commons_file": "File:CatD9T.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/CatD9T.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/CatD9T.jpg/960px-CatD9T.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 2.0",
+      "file": "assets/t3_real_world/t3_14_bulldozer.webp",
+      "sha256": "fcface4a2b2b330aeec139998a58b828a2abe733253b72668597f5905b95ac9d",
+      "size_bytes": 100158,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_15_forklift",
+      "category": "vehicles",
+      "subject": "forklift",
+      "wikipedia_title": "Forklift",
+      "commons_file": "File:Forklift_Truck-no_lines.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Forklift_Truck-no_lines.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Forklift_Truck-no_lines.svg/960px-Forklift_Truck-no_lines.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_15_forklift.webp",
+      "sha256": "dfe7807c4e3c4b4ae0b686f7c3ee87b89cd84521884b347c6b1fa9e073bf9b0b",
+      "size_bytes": 28868,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_16_ambulance",
+      "category": "vehicles",
+      "subject": "ambulance",
+      "wikipedia_title": "Ambulance",
+      "commons_file": "File:Stockholm,_ambulans,_2014,_21.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Stockholm%2C_ambulans%2C_2014%2C_21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Stockholm%2C_ambulans%2C_2014%2C_21.jpg/960px-Stockholm%2C_ambulans%2C_2014%2C_21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_16_ambulance.webp",
+      "sha256": "d2d545f227a010663f78cc577dcc58b24b46f60ac29d04eaa7e92c88b43fad52",
+      "size_bytes": 61130,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_17_vw_camper",
+      "category": "vehicles",
+      "subject": "vw_camper",
+      "wikipedia_title": "Volkswagen Type 2",
+      "commons_file": "File:0385_Porsche_Diesel_Bus_blau.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/0385_Porsche_Diesel_Bus_blau.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/0385_Porsche_Diesel_Bus_blau.jpg/960px-0385_Porsche_Diesel_Bus_blau.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_17_vw_camper.webp",
+      "sha256": "a602fcd37a0ce3c8685e733b7cd995edc5f05fabdadd37eff50b712567599923",
+      "size_bytes": 62094,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_18_semi_truck",
+      "category": "vehicles",
+      "subject": "semi_truck",
+      "wikipedia_title": "Semi-trailer truck",
+      "commons_file": "File:Peterbilt_359_Classic_(1977)_pic2.JPG",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Peterbilt_359_Classic_%281977%29_pic2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Peterbilt_359_Classic_%281977%29_pic2.JPG/960px-Peterbilt_359_Classic_%281977%29_pic2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC0",
+      "file": "assets/t3_real_world/t3_18_semi_truck.webp",
+      "sha256": "cf21a7c6c3e8fe51c642634aa8e8f81345e8e2b995d83beccb154ca7b567afc9",
+      "size_bytes": 55708,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_19_ducati_motorcycle",
+      "category": "vehicles",
+      "subject": "ducati_motorcycle",
+      "wikipedia_title": "Ducati Panigale V4",
+      "commons_file": "File:Ducati_Panigale_V4_-_Tuning_World_Bodensee_2018,_Friedrichshafen_(OW1A0484).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ducati_Panigale_V4_-_Tuning_World_Bodensee_2018%2C_Friedrichshafen_%28OW1A0484%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ducati_Panigale_V4_-_Tuning_World_Bodensee_2018%2C_Friedrichshafen_%28OW1A0484%29.jpg/960px-Ducati_Panigale_V4_-_Tuning_World_Bodensee_2018%2C_Friedrichshafen_%28OW1A0484%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_19_ducati_motorcycle.webp",
+      "sha256": "f814a0e5769932e5e6ccf4221811c0d573e3f765cc95f58c8c576b25b8ec2fe4",
+      "size_bytes": 59850,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_20_vespa_scooter",
+      "category": "vehicles",
+      "subject": "vespa_scooter",
+      "wikipedia_title": "Vespa",
+      "commons_file": "File:PerthVespa.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/PerthVespa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/PerthVespa.jpg/960px-PerthVespa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY 2.5",
+      "file": "assets/t3_real_world/t3_20_vespa_scooter.webp",
+      "sha256": "be51c30fc2c521228168cfd237c6db62b23747136181d9b441daac331012cc4d",
+      "size_bytes": 107406,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_21_steam_locomotive",
+      "category": "vehicles",
+      "subject": "steam_locomotive",
+      "wikipedia_title": "Steam locomotive",
+      "commons_file": "File:Number_4468_Mallard_in_York.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Number_4468_Mallard_in_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Number_4468_Mallard_in_York.jpg/960px-Number_4468_Mallard_in_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_21_steam_locomotive.webp",
+      "sha256": "ac86b7ab81465ea08c6554b65a64b95704d2bdf2b5fcf70a21bca0ee1db46da7",
+      "size_bytes": 73272,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_22_shinkansen_n700",
+      "category": "vehicles",
+      "subject": "shinkansen_n700",
+      "wikipedia_title": "N700 Series Shinkansen",
+      "commons_file": "File:Series-N700A-F20.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Series-N700A-F20.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Series-N700A-F20.jpg/960px-Series-N700A-F20.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_22_shinkansen_n700.webp",
+      "sha256": "092dab06e6f10441ac10a9cf30b63774173e1d45182729cb94b9e719bf5abe58",
+      "size_bytes": 109066,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_23_land_rover_defender",
+      "category": "vehicles",
+      "subject": "land_rover_defender",
+      "wikipedia_title": "Land Rover Defender",
+      "commons_file": "File:2015_Land_Rover_Defender_(L316_MY15)_90_3-door_wagon_(2015-10-24)_01.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/2015_Land_Rover_Defender_%28L316_MY15%29_90_3-door_wagon_%282015-10-24%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2015_Land_Rover_Defender_%28L316_MY15%29_90_3-door_wagon_%282015-10-24%29_01.jpg/960px-2015_Land_Rover_Defender_%28L316_MY15%29_90_3-door_wagon_%282015-10-24%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_23_land_rover_defender.webp",
+      "sha256": "ad17d218bff22a98681e120dbd796050cb1a418b9d74c13db5e911747cb5588a",
+      "size_bytes": 95306,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_24_mini_cooper",
+      "category": "vehicles",
+      "subject": "mini_cooper",
+      "wikipedia_title": "Mini",
+      "commons_file": "File:Morris_Mini-Minor_1959_(621_AOK).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Morris_Mini-Minor_1959_%28621_AOK%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Morris_Mini-Minor_1959_%28621_AOK%29.jpg/960px-Morris_Mini-Minor_1959_%28621_AOK%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 2.5",
+      "file": "assets/t3_real_world/t3_24_mini_cooper.webp",
+      "sha256": "69c6095828d27eb10d330771f45398c4b30c43cc825513526c4e931173bc9957",
+      "size_bytes": 65182,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_25_ferrari_f2004",
+      "category": "vehicles",
+      "subject": "ferrari_f2004",
+      "wikipedia_title": "Ferrari F2004",
+      "commons_file": "File:Michael_Schumacher_Ferrari_2004.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Michael_Schumacher_Ferrari_2004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Michael_Schumacher_Ferrari_2004.jpg/960px-Michael_Schumacher_Ferrari_2004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_25_ferrari_f2004.webp",
+      "sha256": "598fa637d3f9ab0807eb23723fd7f0ff2ec2c90bdc0bb4b748ce81e2cdfdd836",
+      "size_bytes": 37230,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_26_stearman_biplane",
+      "category": "aircraft_space",
+      "subject": "stearman_biplane",
+      "wikipedia_title": "Boeing-Stearman Model 75",
+      "commons_file": "File:Boeing_PT-17-BW_Kaydet_‘23_-_23_-_U.S.Navy’_(N7058Q)_(50906088841).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Boeing_PT-17-BW_Kaydet_%E2%80%9823_-_23_-_U.S.Navy%E2%80%99_%28N7058Q%29_%2850906088841%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Boeing_PT-17-BW_Kaydet_%E2%80%9823_-_23_-_U.S.Navy%E2%80%99_%28N7058Q%29_%2850906088841%29.jpg/960px-Boeing_PT-17-BW_Kaydet_%E2%80%9823_-_23_-_U.S.Navy%E2%80%99_%28N7058Q%29_%2850906088841%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 2.0",
+      "file": "assets/t3_real_world/t3_26_stearman_biplane.webp",
+      "sha256": "68920eb559565362ab577e26758cbe3749f628195c2f3d75bbd75594692cbacd",
+      "size_bytes": 24584,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_27_f16_fighter",
+      "category": "aircraft_space",
+      "subject": "f16_fighter",
+      "wikipedia_title": "General Dynamics F-16 Fighting Falcon",
+      "commons_file": "File:F-16_June_2008.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/F-16_June_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/960px-F-16_June_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_27_f16_fighter.webp",
+      "sha256": "d7caeb89d4952a80dcc40d045a21701630749ae2965c7bdf1d7ef226f666fb35",
+      "size_bytes": 28014,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_28_boeing_747",
+      "category": "aircraft_space",
+      "subject": "boeing_747",
+      "wikipedia_title": "Boeing 747",
+      "commons_file": "File:B-747_Iberia.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/B-747_Iberia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/B-747_Iberia.jpg/960px-B-747_Iberia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY 2.0",
+      "file": "assets/t3_real_world/t3_28_boeing_747.webp",
+      "sha256": "f8240fe64a9bd6ff9cd283f884f66f800333ccbf8a02cebf62293356f55bdb5a",
+      "size_bytes": 36392,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_29_cessna_172",
+      "category": "aircraft_space",
+      "subject": "cessna_172",
+      "wikipedia_title": "Cessna 172",
+      "commons_file": "File:Cessna_172S_Skyhawk_SP,_Private_JP6817606.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Cessna_172S_Skyhawk_SP%2C_Private_JP6817606.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cessna_172S_Skyhawk_SP%2C_Private_JP6817606.jpg/960px-Cessna_172S_Skyhawk_SP%2C_Private_JP6817606.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "GFDL 1.2",
+      "file": "assets/t3_real_world/t3_29_cessna_172.webp",
+      "sha256": "378ca6072d1c9e4e74c2f3d37b662bdcba3f5cd9f172c91a9d05ecb68eb0e07c",
+      "size_bytes": 20638,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_30_bell_helicopter",
+      "category": "aircraft_space",
+      "subject": "bell_helicopter",
+      "wikipedia_title": "Bell 412",
+      "commons_file": "File:(1)Police_Helicopter_039.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%281%29Police_Helicopter_039.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%281%29Police_Helicopter_039.jpg/960px-%281%29Police_Helicopter_039.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_30_bell_helicopter.webp",
+      "sha256": "59f4c963d87f3cbc3a4ee2c862f92d33261cfd1bdaa45b5f2391130d4c0c60c0",
+      "size_bytes": 19128,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_31_apache_helicopter",
+      "category": "aircraft_space",
+      "subject": "apache_helicopter",
+      "wikipedia_title": "Boeing AH-64 Apache",
+      "commons_file": "File:AH-64D_Apache_Longbow.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/AH-64D_Apache_Longbow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/AH-64D_Apache_Longbow.jpg/960px-AH-64D_Apache_Longbow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_31_apache_helicopter.webp",
+      "sha256": "c8a772ca292ef8720d15200d9af935a1be5bcee163e28356c45ff638dd594361",
+      "size_bytes": 51834,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_32_space_shuttle",
+      "category": "aircraft_space",
+      "subject": "space_shuttle",
+      "wikipedia_title": "Space Shuttle Discovery",
+      "commons_file": "File:STS-133_Space_Shuttle_Discovery_after_undocking_3_(cropped).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/STS-133_Space_Shuttle_Discovery_after_undocking_3_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/STS-133_Space_Shuttle_Discovery_after_undocking_3_%28cropped%29.jpg/960px-STS-133_Space_Shuttle_Discovery_after_undocking_3_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_32_space_shuttle.webp",
+      "sha256": "d8a1b0fdde5dc167c1f9f9e1ff5a2fb5ed75bc60b0a97631297a94c63704a16b",
+      "size_bytes": 33864,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_33_saturn_v",
+      "category": "aircraft_space",
+      "subject": "saturn_v",
+      "wikipedia_title": "Saturn V",
+      "commons_file": "File:Apollo_11_Launch_-_GPN-2000-000630.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Apollo_11_Launch_-_GPN-2000-000630.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Apollo_11_Launch_-_GPN-2000-000630.jpg/960px-Apollo_11_Launch_-_GPN-2000-000630.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_33_saturn_v.webp",
+      "sha256": "76f1ab719d04c176d4ab5098be56fa6f5e2a06edad99b2d0ebdd25f329dd746b",
+      "size_bytes": 45974,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_34_mars_rover",
+      "category": "aircraft_space",
+      "subject": "mars_rover",
+      "wikipedia_title": "Curiosity (rover)",
+      "commons_file": "File:Curiosity_Self-Portrait_at_'Big_Sky'_Drilling_Site.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg/960px-Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_34_mars_rover.webp",
+      "sha256": "92a2bf852ede64e2ea5c6be628c8c2bd88134c1181011fd791e0649fff5eaeac",
+      "size_bytes": 79864,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_35_lunar_module",
+      "category": "aircraft_space",
+      "subject": "lunar_module",
+      "wikipedia_title": "Apollo Lunar Module",
+      "commons_file": "File:Apollo_14_Lunar_Module_(LM)_on_the_moon.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Apollo_14_Lunar_Module_%28LM%29_on_the_moon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Apollo_14_Lunar_Module_%28LM%29_on_the_moon.jpg/960px-Apollo_14_Lunar_Module_%28LM%29_on_the_moon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_35_lunar_module.webp",
+      "sha256": "053c9c7778eefbd7d2c261463d7a31e7a9586da97c147546ace107b6127e1fd4",
+      "size_bytes": 93336,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_36_floatplane",
+      "category": "aircraft_space",
+      "subject": "floatplane",
+      "wikipedia_title": "de Havilland Canada DHC-2 Beaver",
+      "commons_file": "File:VH-IDO_De_Havilland_Canada_DHC-2_Beaver_Mk1_Airwaves_Gold_Coast_(8402101541).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/VH-IDO_De_Havilland_Canada_DHC-2_Beaver_Mk1_Airwaves_Gold_Coast_%288402101541%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/VH-IDO_De_Havilland_Canada_DHC-2_Beaver_Mk1_Airwaves_Gold_Coast_%288402101541%29.jpg/960px-VH-IDO_De_Havilland_Canada_DHC-2_Beaver_Mk1_Airwaves_Gold_Coast_%288402101541%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "GFDL",
+      "file": "assets/t3_real_world/t3_36_floatplane.webp",
+      "sha256": "e1ebad9329b17efa4c3111d042f2b1cb03100576bc8c54df802bc9f3c698713e",
+      "size_bytes": 24290,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_37_sailplane",
+      "category": "aircraft_space",
+      "subject": "sailplane",
+      "wikipedia_title": "Glider (sailplane)",
+      "commons_file": "File:PH-1274_Rolladen-Schneider_LS-4b.JPG",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/PH-1274_Rolladen-Schneider_LS-4b.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/PH-1274_Rolladen-Schneider_LS-4b.JPG/960px-PH-1274_Rolladen-Schneider_LS-4b.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC0",
+      "file": "assets/t3_real_world/t3_37_sailplane.webp",
+      "sha256": "3935326b4a781ef255013c7b128324678fef37bea133fe780a3aee328607bb6e",
+      "size_bytes": 13640,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_38_hubble_telescope",
+      "category": "aircraft_space",
+      "subject": "hubble_telescope",
+      "wikipedia_title": "Hubble Space Telescope",
+      "commons_file": "File:Hubble_2009_close-up_2.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Hubble_2009_close-up_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hubble_2009_close-up_2.jpg/960px-Hubble_2009_close-up_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_38_hubble_telescope.webp",
+      "sha256": "2a3f0cad4df7f67c512d2d32b3654c3c6309270d41a4adf1ab0b9944a46ee765",
+      "size_bytes": 32036,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_39_chinook_helicopter",
+      "category": "aircraft_space",
+      "subject": "chinook_helicopter",
+      "wikipedia_title": "Boeing CH-47 Chinook",
+      "commons_file": "File:CH-47_assigned_to_3rd_General_Support_Aviation_Battalion,_82nd_Combat_Aviation_Brigade.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/CH-47_assigned_to_3rd_General_Support_Aviation_Battalion%2C_82nd_Combat_Aviation_Brigade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/CH-47_assigned_to_3rd_General_Support_Aviation_Battalion%2C_82nd_Combat_Aviation_Brigade.jpg/960px-CH-47_assigned_to_3rd_General_Support_Aviation_Battalion%2C_82nd_Combat_Aviation_Brigade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC0",
+      "file": "assets/t3_real_world/t3_39_chinook_helicopter.webp",
+      "sha256": "47335fd436e5b15847bccbac4bfbf3e5a311a779e2f754566d3ae6dcd94e6949",
+      "size_bytes": 20316,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_40_spitfire",
+      "category": "aircraft_space",
+      "subject": "spitfire",
+      "wikipedia_title": "Supermarine Spitfire",
+      "commons_file": "File:Spitfire_-_Season_Premiere_Airshow_2018_(cropped).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Spitfire_-_Season_Premiere_Airshow_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Spitfire_-_Season_Premiere_Airshow_2018_%28cropped%29.jpg/960px-Spitfire_-_Season_Premiere_Airshow_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 2.0",
+      "file": "assets/t3_real_world/t3_40_spitfire.webp",
+      "sha256": "7d2a89930b47f8a452893738bc304e46941e56d844cc4b76200d99950aa0ed7c",
+      "size_bytes": 19930,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_41_eiffel_tower",
+      "category": "architecture",
+      "subject": "eiffel_tower",
+      "wikipedia_title": "Eiffel Tower",
+      "commons_file": "File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/960px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_41_eiffel_tower.webp",
+      "sha256": "579bf49171feff3999fc9805812bcae4f5f73b0af08ec95507869a3406078fc4",
+      "size_bytes": 32986,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_42_big_ben",
+      "category": "architecture",
+      "subject": "big_ben",
+      "wikipedia_title": "Big Ben",
+      "commons_file": "File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg/960px-Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_42_big_ben.webp",
+      "sha256": "d7c29c59ec44e988a5af8b20a983a745f0a1eb94e24da90af7dafcf0f9539a0a",
+      "size_bytes": 43110,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_43_peggys_point_lighthouse",
+      "category": "architecture",
+      "subject": "peggys_point_lighthouse",
+      "wikipedia_title": "Peggys Point Lighthouse",
+      "commons_file": "File:Peggy’s_Cove_Lighthouse.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Peggy%E2%80%99s_Cove_Lighthouse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Peggy%E2%80%99s_Cove_Lighthouse.jpg/960px-Peggy%E2%80%99s_Cove_Lighthouse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC0",
+      "file": "assets/t3_real_world/t3_43_peggys_point_lighthouse.webp",
+      "sha256": "48c6bfbd61bf1eb9433d5851500237c19b62ff361b236e0865ea5f2710f43b2d",
+      "size_bytes": 44942,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_44_neuschwanstein_castle",
+      "category": "architecture",
+      "subject": "neuschwanstein_castle",
+      "wikipedia_title": "Neuschwanstein Castle",
+      "commons_file": "File:Schloss_Neuschwanstein_(45_mm).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Schloss_Neuschwanstein_%2845_mm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Schloss_Neuschwanstein_%2845_mm%29.jpg/960px-Schloss_Neuschwanstein_%2845_mm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY 4.0",
+      "file": "assets/t3_real_world/t3_44_neuschwanstein_castle.webp",
+      "sha256": "aad5233e4f7d93a1d836025038d1c3cd8da94aaee2e053b5d656254d204c6050",
+      "size_bytes": 75872,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_45_kinderdijk_windmill",
+      "category": "architecture",
+      "subject": "kinderdijk_windmill",
+      "wikipedia_title": "Kinderdijk",
+      "commons_file": "File:KinderdijkMolens02.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/KinderdijkMolens02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/KinderdijkMolens02.jpg/960px-KinderdijkMolens02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_45_kinderdijk_windmill.webp",
+      "sha256": "a0cb327eb6640a167fcffb5164021c5c93e0a8424ddd62fbed5f3d9ff2d60a56",
+      "size_bytes": 51206,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_46_log_cabin",
+      "category": "architecture",
+      "subject": "log_cabin",
+      "wikipedia_title": "Log cabin",
+      "commons_file": "File:Norskfolkemuseum_1.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Norskfolkemuseum_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Norskfolkemuseum_1.jpg/960px-Norskfolkemuseum_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_46_log_cabin.webp",
+      "sha256": "066e879b1ee402ef199e81e55f99d65512aabe3d3779e02d77145aa9c50461aa",
+      "size_bytes": 105848,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_47_tower_bridge",
+      "category": "architecture",
+      "subject": "tower_bridge",
+      "wikipedia_title": "Tower Bridge",
+      "commons_file": "File:Tower_Bridge_at_Dawn.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Tower_Bridge_at_Dawn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_Bridge_at_Dawn.jpg/960px-Tower_Bridge_at_Dawn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_47_tower_bridge.webp",
+      "sha256": "b589d9c0ca05e3a0f1215b121d6726be0e7b752aa27bcbbb5a0646106ac80e31",
+      "size_bytes": 44564,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_48_pagoda",
+      "category": "architecture",
+      "subject": "pagoda",
+      "wikipedia_title": "To-ji",
+      "commons_file": "File:Toji_2015.JPG",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Toji_2015.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Toji_2015.JPG/960px-Toji_2015.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_48_pagoda.webp",
+      "sha256": "ec70f443cfba0ac9e23c7a673bbec08d9c9c2143b1952a97d300a982d4d32c63",
+      "size_bytes": 81020,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_49_taj_mahal",
+      "category": "architecture",
+      "subject": "taj_mahal",
+      "wikipedia_title": "Taj Mahal",
+      "commons_file": "File:Taj_Mahal_(Edited).jpeg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Taj_Mahal_%28Edited%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/960px-Taj_Mahal_%28Edited%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_49_taj_mahal.webp",
+      "sha256": "e32023403ac7e140ab8d3f4ffcba67b98ef39ff830d982ceda5745aa43e91fe3",
+      "size_bytes": 48044,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_50_colosseum",
+      "category": "architecture",
+      "subject": "colosseum",
+      "wikipedia_title": "Colosseum",
+      "commons_file": "File:Colosseo_2020.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Colosseo_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_50_colosseum.webp",
+      "sha256": "4cecafa8c127ceea3c552919a840a4950e161c6159029a77683e6ecdbd142b85",
+      "size_bytes": 67754,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_51_fallingwater",
+      "category": "architecture",
+      "subject": "fallingwater",
+      "wikipedia_title": "Fallingwater",
+      "commons_file": "File:Fallingwater3.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Fallingwater3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Fallingwater3.jpg/960px-Fallingwater3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC0",
+      "file": "assets/t3_real_world/t3_51_fallingwater.webp",
+      "sha256": "bc3f0db3e6f34cb68e29ce7c4d793140e55ae69f25b9ad7e978dcf2ef115b303",
+      "size_bytes": 110506,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_52_red_barn",
+      "category": "architecture",
+      "subject": "red_barn",
+      "wikipedia_title": "Barn",
+      "commons_file": "File:Zalmon_Read_Barn_back_view.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Zalmon_Read_Barn_back_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Zalmon_Read_Barn_back_view.jpg/960px-Zalmon_Read_Barn_back_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_52_red_barn.webp",
+      "sha256": "0189566eb400cbd36db0e24ca1bb018edf621d51f34b31128784b5c2398fac03",
+      "size_bytes": 65116,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_53_golden_gate_bridge",
+      "category": "architecture",
+      "subject": "golden_gate_bridge",
+      "wikipedia_title": "Golden Gate Bridge",
+      "commons_file": "File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/960px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_53_golden_gate_bridge.webp",
+      "sha256": "cbd7147d80ee067b9d4941ea3a0d98f9abd92a49164bae1521b6b92ffc1ab33a",
+      "size_bytes": 53280,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_54_great_pyramid",
+      "category": "architecture",
+      "subject": "great_pyramid",
+      "wikipedia_title": "Great Pyramid of Giza",
+      "commons_file": "File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg/960px-Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_54_great_pyramid.webp",
+      "sha256": "39067d2afc5878b25a228319f475a6ac9661aa8553b9c1165d3c5c6f0475f5b8",
+      "size_bytes": 67508,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_55_sydney_opera_house",
+      "category": "architecture",
+      "subject": "sydney_opera_house",
+      "wikipedia_title": "Sydney Opera House",
+      "commons_file": "File:Sydney_opera_house_side_view.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Sydney_opera_house_side_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sydney_opera_house_side_view.jpg/960px-Sydney_opera_house_side_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_55_sydney_opera_house.webp",
+      "sha256": "b895fa7af65fd3e885d45cbf28c6a34988b8d1cb78f5f2d85256eb96382b01de",
+      "size_bytes": 49512,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_56_bengal_tiger",
+      "category": "creatures_robots",
+      "subject": "bengal_tiger",
+      "wikipedia_title": "Bengal tiger",
+      "commons_file": "File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg/960px-Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_56_bengal_tiger.webp",
+      "sha256": "9a077d036e28388a05f80c740d885f01822b06e74e97ab455d9113283dce9af0",
+      "size_bytes": 85246,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_57_african_elephant",
+      "category": "creatures_robots",
+      "subject": "african_elephant",
+      "wikipedia_title": "African bush elephant",
+      "commons_file": "File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/960px-178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_57_african_elephant.webp",
+      "sha256": "7c8a67556ad5cf68d47c50b93699e5e6e22ade857eb18041c926f0ff6a425fa6",
+      "size_bytes": 56572,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_58_barn_owl",
+      "category": "creatures_robots",
+      "subject": "barn_owl",
+      "wikipedia_title": "Barn owl",
+      "commons_file": "File:American_Barn_Owl_(Tyto_furcata_guatemalae),_Orange_Walk.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/American_Barn_Owl_%28Tyto_furcata_guatemalae%29%2C_Orange_Walk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/American_Barn_Owl_%28Tyto_furcata_guatemalae%29%2C_Orange_Walk.jpg/960px-American_Barn_Owl_%28Tyto_furcata_guatemalae%29%2C_Orange_Walk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_58_barn_owl.webp",
+      "sha256": "6480778182521b0ff3e0f8c74845291f1abdf268f3684ee6906f73d5ebca0f12",
+      "size_bytes": 25198,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_59_red_fox",
+      "category": "creatures_robots",
+      "subject": "red_fox",
+      "wikipedia_title": "Red fox",
+      "commons_file": "File:Portrait_of_a_red_fox_in_Rautas_fjällurskog_(4×3).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg/960px-Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_59_red_fox.webp",
+      "sha256": "d13a65956150e87f8c6426dee4e55620536ade9f574646021ef6c0de0db8f6bc",
+      "size_bytes": 41648,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_60_sea_turtle",
+      "category": "creatures_robots",
+      "subject": "sea_turtle",
+      "wikipedia_title": "Green sea turtle",
+      "commons_file": "File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/960px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_60_sea_turtle.webp",
+      "sha256": "923197b40e54f7388aeba45ba945a27b851dcff65331681b2d6f768dead452b2",
+      "size_bytes": 69384,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_61_trex_skeleton",
+      "category": "creatures_robots",
+      "subject": "trex_skeleton",
+      "wikipedia_title": "Sue (dinosaur)",
+      "commons_file": "File:FMNH_SUE_Trex.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/FMNH_SUE_Trex.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/FMNH_SUE_Trex.jpg/960px-FMNH_SUE_Trex.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_61_trex_skeleton.webp",
+      "sha256": "a4777f7a09b681dc20119ce2a95590f0e9a498e6fb78e752ab6272c76cc2fcc9",
+      "size_bytes": 55680,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_62_bald_eagle",
+      "category": "creatures_robots",
+      "subject": "bald_eagle",
+      "wikipedia_title": "Bald eagle",
+      "commons_file": "File:Bald_eagle_about_to_fly_in_Alaska_(2016).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/960px-Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY 2.0",
+      "file": "assets/t3_real_world/t3_62_bald_eagle.webp",
+      "sha256": "be919703e5eb578ae7ec0e2d8571b137de433a351ab9b8777724512865c99985",
+      "size_bytes": 40614,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_63_emperor_penguin",
+      "category": "creatures_robots",
+      "subject": "emperor_penguin",
+      "wikipedia_title": "Emperor penguin",
+      "commons_file": "File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "CC BY 2.0",
+      "file": "assets/t3_real_world/t3_63_emperor_penguin.webp",
+      "sha256": "d1122b0e5181a3368c4d7a6a78fc92ad0b9bce840df9be9dd90a620bf8b6ecb4",
+      "size_bytes": 22562,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_64_reticulated_giraffe",
+      "category": "creatures_robots",
+      "subject": "reticulated_giraffe",
+      "wikipedia_title": "Reticulated giraffe",
+      "commons_file": "File:Two_Giraffes.PNG",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Two_Giraffes.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Two_Giraffes.PNG/960px-Two_Giraffes.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 2.0",
+      "file": "assets/t3_real_world/t3_64_reticulated_giraffe.webp",
+      "sha256": "7f069eb103c7728aeb2c8fa33e3c01cc1d4ed26618b0dedc6c2ab4284b250968",
+      "size_bytes": 169692,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_65_stag_beetle",
+      "category": "creatures_robots",
+      "subject": "stag_beetle",
+      "wikipedia_title": "Lucanus cervus",
+      "commons_file": "File:Lucanus_cervus.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Lucanus_cervus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Lucanus_cervus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_65_stag_beetle.webp",
+      "sha256": "f44b6e8b341036369437e2201db09868463ff0e2007c6620497b60b39c22c8dc",
+      "size_bytes": 91600,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_66_industrial_robot",
+      "category": "creatures_robots",
+      "subject": "industrial_robot",
+      "wikipedia_title": "Industrial robot",
+      "commons_file": "File:Automation_of_foundry_with_robot.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_66_industrial_robot.webp",
+      "sha256": "6f899e4dba1c4a3ae5cb2856533dfb7cfab33d0f26def4d5f88e92424e8e32f8",
+      "size_bytes": 64840,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_67_asimo_robot",
+      "category": "creatures_robots",
+      "subject": "asimo_robot",
+      "wikipedia_title": "ASIMO",
+      "commons_file": "File:Honda_ASIMO_(ver._2011)_2011_Tokyo_Motor_Show.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Honda_ASIMO_%28ver._2011%29_2011_Tokyo_Motor_Show.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Honda_ASIMO_%28ver._2011%29_2011_Tokyo_Motor_Show.jpg/960px-Honda_ASIMO_%28ver._2011%29_2011_Tokyo_Motor_Show.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_67_asimo_robot.webp",
+      "sha256": "9bde28b7a8b8d67c98481df36d7fd5a07687da4d5a59e4a3f713bcb1a7ec5bf2",
+      "size_bytes": 23818,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_68_nao_robot",
+      "category": "creatures_robots",
+      "subject": "nao_robot",
+      "wikipedia_title": "Nao (robot)",
+      "commons_file": "File:Nao_Robot_(Robocup_2016).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Nao_Robot_%28Robocup_2016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Nao_Robot_%28Robocup_2016%29.jpg/960px-Nao_Robot_%28Robocup_2016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC0",
+      "file": "assets/t3_real_world/t3_68_nao_robot.webp",
+      "sha256": "582ccfbc8c604df832687d22d2424a2c930e5399f52fd445b0bac6d580053f1f",
+      "size_bytes": 41732,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_69_triceratops_skeleton",
+      "category": "creatures_robots",
+      "subject": "triceratops_skeleton",
+      "wikipedia_title": "Triceratops",
+      "commons_file": "File:Triceratops_herd_AM.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Triceratops_herd_AM.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Triceratops_herd_AM.jpg/960px-Triceratops_herd_AM.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY 4.0",
+      "file": "assets/t3_real_world/t3_69_triceratops_skeleton.webp",
+      "sha256": "9e21af8e341312528abfca4c4ccd21e6ed86e69da68c3c82d61687b43da04668",
+      "size_bytes": 78396,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_70_giant_panda",
+      "category": "creatures_robots",
+      "subject": "giant_panda",
+      "wikipedia_title": "Giant panda",
+      "commons_file": "File:Grosser_Panda.JPG",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Grosser_Panda.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.JPG/960px-Grosser_Panda.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_70_giant_panda.webp",
+      "sha256": "3c265bc04f50a14cfbe67e30da05bfd7894cb3d5257e7fe7640edcf201944b02",
+      "size_bytes": 72874,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_71_fender_stratocaster",
+      "category": "everyday_objects",
+      "subject": "fender_stratocaster",
+      "wikipedia_title": "Fender Stratocaster",
+      "commons_file": "File:Fender_Stratocaster_004-2.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Fender_Stratocaster_004-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Fender_Stratocaster_004-2.jpg/960px-Fender_Stratocaster_004-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_71_fender_stratocaster.webp",
+      "sha256": "b2c46e6f098725d8873b322199d3a5c5b9de6b45266b5f58a4503543b705b6c5",
+      "size_bytes": 13076,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_72_nikon_f_camera",
+      "category": "everyday_objects",
+      "subject": "nikon_f_camera",
+      "wikipedia_title": "Nikon F",
+      "commons_file": "File:Nikonf.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Nikonf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Nikonf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "Attribution",
+      "file": "assets/t3_real_world/t3_72_nikon_f_camera.webp",
+      "sha256": "3b46b631d6f240c6fa2be115fb921056df1f66b6f6283e0a8b6b365301bda638",
+      "size_bytes": 33368,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_73_anglepoise_lamp",
+      "category": "everyday_objects",
+      "subject": "anglepoise_lamp",
+      "wikipedia_title": "Anglepoise lamp",
+      "commons_file": "File:Anglepoise1227.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Anglepoise1227.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Anglepoise1227.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_73_anglepoise_lamp.webp",
+      "sha256": "0177f674c25d87ea53be3227745e430fddf4f1f2328ba8d44d75af518fbe980d",
+      "size_bytes": 19078,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_74_sailing_yacht",
+      "category": "everyday_objects",
+      "subject": "sailing_yacht",
+      "wikipedia_title": "Yacht",
+      "commons_file": "File:Bavaria_Cruiser_45.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Bavaria_Cruiser_45.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Bavaria_Cruiser_45.jpg/960px-Bavaria_Cruiser_45.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_74_sailing_yacht.webp",
+      "sha256": "f0ebe0966069090d32ee48532ed8d2cb7fc0fabccb53ffa2f3de0edbddf37df2",
+      "size_bytes": 72448,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_75_eames_chair",
+      "category": "everyday_objects",
+      "subject": "eames_chair",
+      "wikipedia_title": "Eames Lounge Chair",
+      "commons_file": "File:Eameslounch.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Eameslounch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Eameslounch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_75_eames_chair.webp",
+      "sha256": "076cb1dae8882c1b9519443a50a1fe67c74bb0e40d9ef2aaee8f377356d38199",
+      "size_bytes": 16248,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_76_rotary_phone",
+      "category": "everyday_objects",
+      "subject": "rotary_phone",
+      "wikipedia_title": "Model 500 telephone",
+      "commons_file": "File:Model500Telephone1951.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Model500Telephone1951.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Model500Telephone1951.jpg/960px-Model500Telephone1951.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "Public domain",
+      "file": "assets/t3_real_world/t3_76_rotary_phone.webp",
+      "sha256": "cc647f850d139a55e38e7853de8e7e68cd45cc5be76752083098c4881c772675",
+      "size_bytes": 124588,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_77_grand_piano",
+      "category": "everyday_objects",
+      "subject": "grand_piano",
+      "wikipedia_title": "Grand piano",
+      "commons_file": "File:Steinway_Vienna_002.JPG",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Steinway_Vienna_002.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Steinway_Vienna_002.JPG/960px-Steinway_Vienna_002.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_77_grand_piano.webp",
+      "sha256": "277f72355482e280f574224bd55dc8885ce55c6dc77b957542263786333964c1",
+      "size_bytes": 63450,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": true
+    },
+    {
+      "id": "t3_78_refracting_telescope",
+      "category": "everyday_objects",
+      "subject": "refracting_telescope",
+      "wikipedia_title": "Refracting telescope",
+      "commons_file": "File:Zeiss2.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Zeiss2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Zeiss2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_78_refracting_telescope.webp",
+      "sha256": "9e1ee6a14d7c71733d194dcc3229629cb5441d68de2268581142608b8171435e",
+      "size_bytes": 33712,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_79_typewriter",
+      "category": "everyday_objects",
+      "subject": "typewriter",
+      "wikipedia_title": "Typewriter",
+      "commons_file": "File:MEK_II-371.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/MEK_II-371.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/MEK_II-371.jpg/960px-MEK_II-371.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "file": "assets/t3_real_world/t3_79_typewriter.webp",
+      "sha256": "38b1af00be748e4df25d5f0ba54b9d4525bf86f1671e036040412b2a5062699f",
+      "size_bytes": 65072,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    },
+    {
+      "id": "t3_80_tall_ship",
+      "category": "everyday_objects",
+      "subject": "tall_ship",
+      "wikipedia_title": "Tall ship",
+      "commons_file": "File:Tall_ship_off_of_Newlyn_3.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Tall_ship_off_of_Newlyn_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Tall_ship_off_of_Newlyn_3.jpg/960px-Tall_ship_off_of_Newlyn_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "file": "assets/t3_real_world/t3_80_tall_ship.webp",
+      "sha256": "77be7d00bf373fb9f36a3b636993bc4512c4c9f478657810fa47592749c74474",
+      "size_bytes": 88708,
+      "resolution": [
+        640,
+        640
+      ],
+      "is_human_calibration": false
+    }
+  ]
+}

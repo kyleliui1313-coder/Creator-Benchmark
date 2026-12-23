@@ -139,6 +139,34 @@ class TestPipelinesAndLock(unittest.TestCase):
         v_clean = guard.check_omr_set("99999-1", ["3001.dat", "3023.dat"])
         self.assertEqual(v_clean, [])
 
+    def test_t3_real_world_80_images_match_frozen_lock(self) -> None:
+        import hashlib
+
+        manifest_path = REPO_ROOT / "splits" / "t3_real_world_manifest.json"
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        lock = json.loads(LOCK_PATH.read_text(encoding="utf-8"))
+
+        items = manifest["items"]
+        self.assertEqual(len(items), 80)
+        self.assertEqual(sum(1 for it in items if it["is_human_calibration"]), 20)
+
+        locked_hashes = lock["zero_leakage_exclusions"]["heldout_real_world_image_hashes"]
+        self.assertEqual(len(locked_hashes), 80)
+
+        actual_hashes = []
+        for it in items:
+            img_path = REPO_ROOT / it["file"]
+            self.assertTrue(img_path.exists(), msg=f"Missing T3 image: {img_path}")
+            h = hashlib.sha256(img_path.read_bytes()).hexdigest()
+            self.assertEqual(h, it["sha256"])
+            actual_hashes.append(h)
+
+        self.assertEqual(actual_hashes, locked_hashes)
+        guard = ZeroLeakageGuard.from_lockfile(LOCK_PATH)
+        violations = guard.audit_manifest({}, image_hashes=[actual_hashes[0]])
+        self.assertEqual(len(violations), 1)
+        self.assertEqual(violations[0].kind, "heldout_real_world_image")
+
 
 if __name__ == "__main__":
     unittest.main()
