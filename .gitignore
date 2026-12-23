@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Large benchmark data assets & rendered images (stored outside git or via LFS/HF)
+data/
+assets_cache/
+renders/
+predictions/
+reports/*.json
+!splits/splits_lock.json
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

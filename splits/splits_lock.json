@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "benchmark_name": "CreatorBench",
+  "status": "draft_ready_to_populate",
+  "frozen_at_utc": null,
+  "physics_policy": {
+    "unit": "mm",
+    "ldu_to_mm": 0.4,
+    "max_penetration_mm": 0.05,
+    "require_single_component": true,
+    "require_static_stability": true
+  },
+  "image_policy": {
+    "resolution": [640, 640],
+    "t1_t2_easy_views": 4,
+    "t1_t2_hard_views": 1,
+    "t3_alignment_views": 24,
+    "t3_human_calibration_count": 20
+  },
+  "zero_leakage_exclusions": {
+    "excluded_ldraw_part_ids": [],
+    "excluded_external_mesh_hashes": [],
+    "heldout_omr_set_ids": {
+      "vehicles": [],
+      "aircraft_space": [],
+      "architecture": [],
+      "mechs_creatures": [],
+      "large_scale_600_plus": []
+    },
+    "heldout_real_world_image_hashes": []
+  },
+  "track_quotas": {
+    "T1_T2_shared_cases": 120,
+    "T3_real_world_cases": 80,
+    "T4_unseen_ldraw_parts": 80,
+    "T4_unseen_external_meshes": 40,
+    "T4_zero_shot_assembly_cases": 60,
+    "T5_simplification_cases": 100,
+    "T5_localized_edit_cases": 100,
+    "T6_free_generation_seeds": 64,
+    "T6_scale_buckets": {
+      "small_lt_200": 30,
+      "medium_200_600": 20,
+      "large_600_2000_plus": 15
+    }
+  },
+  "manifest_sha256": null
+}

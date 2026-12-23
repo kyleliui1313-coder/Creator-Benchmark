@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "creator-benchmark"
+version = "1.0.0"
+description = "CreatorBench v1.0: Deterministic 6-axis evaluation suite (T1-T6) for 3D modular assembly foundation models"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+full = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "trimesh>=4.0",
+    "pillow>=10.0",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+creator-bench = "creator_bench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["creator_bench*"]

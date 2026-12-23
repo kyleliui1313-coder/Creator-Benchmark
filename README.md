@@ -1,0 +1,57 @@
+# Creator-Benchmark (`CreatorBench v1.0`)
+
+> **面向通用 3D 模块化装配基座（[Creator-base](https://github.com/kyleliui1313-coder/Creator-base)）的六维量化评测基准与确定性打分引擎**
+
+`Creator-Benchmark` 将评测数据锁、指标计算逻辑与模型训练仓库完全隔离，用于在 **预训练（Stage 0–1）→ 专精微调（Stage 2）→ RLVR 进化（Stage 3）** 的每一个检查点上，客观、防作弊、可复现地衡量 3D 装配模型的真实能力。
+
+---
+
+## 核心设计原则
+
+1. **物理合法性一票否决（Hard Physics Gate）**：任何穿模（`> 0.05 mm`）、悬空断联或重心失稳的样本，其主质量分强制归零或单独拒收，杜绝“靠穿模堆表面来刷视觉/几何分”。
+2. **评测代码与数据锁先于训练冻结（Zero-Leakage First）**：在构造第一条预训练样本前，通过 [`splits/splits_lock.json`](splits/splits_lock.json) 锁定留出零件 ID、未见 `.glb/.stl` 资产及留出 OMR 套装 ID，所有训练管线必须强制读取该黑名单进行去重。
+3. **跨模型统一协议**：`MODEL-Creator-1 v1.1`（旧基线）、`Creator-base`（通用底座）与未来 `Creator 2` 专精模型使用完全一致的提交协议与确定性打分器，实现跨代纵向对比。
+4. **防刷分抗投机（Anti-Hacking）**：所有主观性指标均拆解为可计算几何/物理代理指标，并引入外壳保真硬门控、未见件强制参与率、对称感知匹配与小样本盲测校准。
+
+---
+
+## 六项核心基准总览（T1 – T6）
+
+| 基准 | 名称 | 输入 | 可用零件 | 核心考察能力 | 一票否决 / 核心量化指标 |
+|---|---|---|---|---|---|
+| **T1** | **限定零件重建** | 已有拼装模型 `640×640` 图片（4 视角 Easy / 单视角 Hard） | 原模型实际使用的零件及精确数量 | 视觉理解、空间定位、拼装能力 | `PhysValid`（门控）、`InvUtil`、对称感知 `PartMM_mm`、`PA@2mm`、`RotErr_deg`、`CD_mm` |
+| **T2** | **开放零件重建** | 与 T1 完全相同的图片 | 完整 LDraw 零件库 | 自主选件、结构规划、拼装能力 | `PhysValid`（门控）、`F-Score@2mm`、`CD_mm`、`NormalCons`、6 视角 Lab `ColorΔE`、`PartRatio`、诊断差值 `Δ(T2-T1)` |
+| **T3** | **现实物体重建** | 真实世界物体 `640×640` 图片（照片 / 产品图） | 训练期间接触过的零件 | 视觉抽象、结构迁移、创造性组合 | `PhysValid`（门控）、24 视角最佳对齐 `Sil-IoU`、`Depth-Corr`、`MV-Coherence`、独立冻结 `DINOv2-Large` `VisSim`、`CraftScore` + 20 例盲测校准 |
+| **T4** | **未见新零件泛化** | 留出未见 LDraw 件 + 外部 `.glb/.stl`（含单件探针与含新件模型图） | 包含 10%–35% 零样本未见新零件的零件池 | `Mesh2Token` 通用几何表征、零样本接触配对与装配 | **T4-A 表征探针**：`Occ-IoU`、`Surf-CD_mm`、`Contact-AP`、`AnchorRecall@(1.5mm,10°)`<br>**T4-B 零样本装配**：`PhysValid`、`UnseenUsage%`、`SeatErr_mm`、`RotErr_deg`、`DropRatio` |
+| **T5** | **结构简化与局部调整** | 待优化冗余模型 / 含局部缺陷的已有装配体 + 局部编辑指令/目标图 | 完整库（或指定增量件） | 零件精简、无损重构、精准局部修型（`MERGE / REPLACE / DELETE`） | **T5-A 结构简化**：外壳保真硬门控（`CD≤1.0mm ∧ NormalCons≥0.95`）下的 `ValidReduct%`、`OptRecovery%`<br>**T5-B 局部改型**：`DefectFixed%`、`PreservRate% ≥ 95%`、`EditSteps` |
+| **T6** | **无图自由创造与千件压测** | 无目标图（仅模式/风格/尺度条件）或 500–2,000+ 件超大装配任务 | 完整库 + 3D BPE 递归子组件折叠 | 独立结构创造力、长程一致性、恒定 $O(1)$ 延迟扩展与子组件折叠 | **T6-A 自由创造**：`Free-PhysValid`、`DivCD`、`DivParts`、`FD-DINO`、`CraftScore`<br>**T6-B 千件压测**：`ScaleRetention`、`LatencyRatio ≤ 1.3×`、`FoldCoverage%`、`StepSaved%`、`SymErr_mm`、`PartEntropy` |
+
+---
+
+## 文档与目录结构
+
+- **[docs/BENCHMARK_SPEC.md](docs/BENCHMARK_SPEC.md)**：CreatorBench v1.0 完整数学定义、门控公式、防作弊机制、样本分层与阶段验收标准
+- **[docs/SUBMISSION_PROTOCOL.md](docs/SUBMISSION_PROTOCOL.md)**：模型预测输出格式规范、数据锁校验规则与打分报告 Schema
+- **[splits/splits_lock.json](splits/splits_lock.json)**：零泄漏测试集锁文件（含版本号、黑名单区域与 SHA-256 清单字段）
+- **[creator_bench/](creator_bench/)**：确定性评测核心库（几何对齐、对称感知 Hungarian 匹配、0.05 mm 物理校验、T1–T6 指标计算、Scorecard 回归对比与 CLI）
+- **[tests/test_metrics.py](tests/test_metrics.py)**：核心数学公式与反作弊边界条件单元测试
+
+---
+
+## 快速开始
+
+```bash
+# 运行全部核心指标与门控单元测试（零外部依赖即可运行）
+python3 -m unittest discover -s tests -v
+
+# 校验 splits_lock.json 结构与防泄漏完整性
+python3 -m creator_bench.cli validate-lock splits/splits_lock.json
+
+# 运行内置自检样例并输出 Scorecard
+python3 -m creator_bench.cli self-test
+
+# 对比两个检查点的 Scorecard JSON（输出回归差异表）
+python3 -m creator_bench.cli diff baseline_scorecard.json candidate_scorecard.json
+```
+
+> 可选加速依赖：在 GPU 工作站或评测机上可安装 `pip install -e ".[full]"`（引入 `numpy` / `scipy` / `trimesh`）以处理完整高密度三角网格与大规模点云。
