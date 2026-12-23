@@ -79,4 +79,47 @@ python3 -m creator_bench.cli self-test
 python3 -m creator_bench.cli diff baseline_scorecard.json candidate_scorecard.json
 ```
 
+---
+
+## 直接评测大语言模型 / 多模态大模型（LLM / VLM）
+
+`Creator-Benchmark` 内置零依赖的 **OpenAI 兼容接口评测器** 与 **免 API 网页聊天导出/打分模式**，可直接把 GPT / Gemini / Claude / DeepSeek / Qwen / Ollama 等大模型跑一遍，产出标准 `scorecard.json` 作为外部基线（后续用 `creator-bench diff` 与 `Creator-base` 同台对比）：
+
+### 方式 A：通过 OpenAI 兼容 API 一键自动评测（支持纯文本 `T5A,T5B,T6A` 与多模态视觉 `T3`）
+
+```bash
+# 例 1：测 DeepSeek（纯文本结构简化 T5-A / 局部修复 T5-B / 自由创造 T6-A）
+export DEEPSEEK_API_KEY="your_key"
+python3 -m creator_bench.cli eval-llm \
+  --base-url https://api.deepseek.com/v1 \
+  --model deepseek-reasoner \
+  --api-key-env DEEPSEEK_API_KEY \
+  --tracks T5A,T5B,T6A \
+  --limit 4 \
+  --out reports/deepseek_r1
+
+# 例 2：测多模态视觉大模型（OpenAI / Gemini OpenAI-compat / OpenRouter，含 640x640 T3 现实物体照片）
+export OPENAI_API_KEY="your_key"
+python3 -m creator_bench.cli eval-llm \
+  --base-url https://api.openai.com/v1 \
+  --model gpt-4o \
+  --tracks T5A,T5B,T6A,T3 \
+  --limit 4 \
+  --out reports/gpt4o
+```
+
+### 方式 B：免 API 网页聊天手动评测（直接复制进 ChatGPT / Gemini / Claude 网页版）
+
+```bash
+# 1. 导出标准 Markdown 题目包（含系统提示词、LDraw 坐标表与 T3 图片路径）
+python3 -m creator_bench.cli export-llm-prompts --tracks T5A,T5B,T6A,T3 --limit 4 --out work/llm_pack
+
+# 2. 把网页模型的回复保存为 work/llm_pack/responses/<case_id>.txt 后一键自动打分
+python3 -m creator_bench.cli score-llm-dir \
+  --pack work/llm_pack \
+  --responses work/llm_pack/responses \
+  --model-id gemini-web-pro \
+  --out reports/gemini_web_scorecard.json
+```
+
 > 可选加速依赖：在 GPU 工作站或评测机上可安装 `pip install -e ".[full]"`（引入 `numpy` / `scipy` / `trimesh`）以处理完整高密度三角网格与大规模点云。

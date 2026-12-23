@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -11,6 +12,13 @@ from creator_bench.generators.t4_external_meshes import generate_t4_external_mes
 from creator_bench.geometry import rot_y
 from creator_bench.ldraw import parse_mpd_file
 from creator_bench.leakage import ZeroLeakageGuard
+from creator_bench.llm_eval import (
+    OpenAICompatClient,
+    evaluate_llm_tracks,
+    export_manual_prompt_pack,
+    score_manual_ldr_directory,
+)
+from creator_bench.mesh_backend import ensure_surface
 from creator_bench.metrics import (
     evaluate_t1_case,
     evaluate_t2_case,
@@ -174,6 +182,36 @@ def main(argv: list[str] | None = None) -> int:
     p_t1.add_argument("--pred", type=Path, required=True)
     p_t1.add_argument("--gt", type=Path, required=True)
 
+    p_llm = sub.add_parser(
+        "eval-llm",
+        help="Evaluate any OpenAI-compatible LLM/VLM on CreatorBench tracks (T5A, T5B, T6A, T3)",
+    )
+    p_llm.add_argument("--base-url", type=str, default="https://api.openai.com/v1")
+    p_llm.add_argument("--model", type=str, required=True)
+    p_llm.add_argument("--api-key-env", type=str, default="OPENAI_API_KEY")
+    p_llm.add_argument("--tracks", type=str, default="T5A,T5B,T6A", help="Comma-separated: T5A,T5B,T6A,T3")
+    p_llm.add_argument("--limit", type=int, default=4, help="Max cases per track")
+    p_llm.add_argument("--temperature", type=float, default=0.2)
+    p_llm.add_argument("--max-tokens", type=int, default=4096)
+    p_llm.add_argument("--out", type=Path, required=True, help="Output directory for responses & scorecard.json")
+
+    p_exp = sub.add_parser(
+        "export-llm-prompts",
+        help="Export standalone Markdown prompts for manual web-chat testing (ChatGPT/Gemini/Claude/DeepSeek)",
+    )
+    p_exp.add_argument("--tracks", type=str, default="T5A,T5B,T6A,T3")
+    p_exp.add_argument("--limit", type=int, default=4)
+    p_exp.add_argument("--out", type=Path, required=True)
+
+    p_score = sub.add_parser(
+        "score-llm-dir",
+        help="Score a directory of manual LLM outputs against an exported prompt pack",
+    )
+    p_score.add_argument("--pack", type=Path, required=True, help="Directory created by export-llm-prompts")
+    p_score.add_argument("--responses", type=Path, required=True, help="Directory containing <case_id>.txt/.ldr")
+    p_score.add_argument("--model-id", type=str, required=True)
+    p_score.add_argument("--out", type=Path, required=True, help="Output scorecard JSON path")
+
     sub.add_parser("self-test", help="Run built-in T1-T6 synthetic self-test")
 
     args = parser.parse_args(argv)
@@ -238,10 +276,45 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     if args.command == "eval-ldr-t1":
-        pred_asm = parse_mpd_file(args.pred)
-        gt_asm = parse_mpd_file(args.gt)
+        pred_asm = ensure_surface(parse_mpd_file(args.pred))
+        gt_asm = ensure_surface(parse_mpd_file(args.gt))
         res = evaluate_t1_case(pred_asm, gt_asm)
         print(json.dumps(res, indent=2))
+        return 0
+
+    if args.command == "eval-llm":
+        api_key = os.environ.get(args.api_key_env, "")
+        if not api_key:
+            print(f"ERROR: Environment variable {args.api_key_env} is not set.", file=sys.stderr)
+            return 1
+        tracks = [t.strip() for t in args.tracks.split(",") if t.strip()]
+        client = OpenAICompatClient(
+            base_url=args.base_url,
+            model=args.model,
+            api_key=api_key,
+            temperature=args.temperature,
+            max_tokens=args.max_tokens,
+        )
+        card = evaluate_llm_tracks(client, tracks=tracks, out_dir=args.out, limit_per_track=args.limit)
+        print(format_scorecard_markdown(card))
+        return 0
+
+    if args.command == "export-llm-prompts":
+        tracks = [t.strip() for t in args.tracks.split(",") if t.strip()]
+        manifest_path = export_manual_prompt_pack(args.out, tracks=tracks, limit_per_track=args.limit)
+        print(f"Exported manual prompt pack -> {args.out}")
+        print(f"Manifest: {manifest_path}")
+        print(f"Drop LLM replies as <case_id>.txt into {args.out / 'responses'}, then run score-llm-dir.")
+        return 0
+
+    if args.command == "score-llm-dir":
+        card = score_manual_ldr_directory(
+            pack_dir=args.pack,
+            responses_dir=args.responses,
+            model_id=args.model_id,
+            out_json=args.out,
+        )
+        print(format_scorecard_markdown(card))
         return 0
 
     if args.command == "self-test":
