@@ -32,25 +32,43 @@
 
 - **[docs/BENCHMARK_SPEC.md](docs/BENCHMARK_SPEC.md)**：CreatorBench v1.0 完整数学定义、门控公式、防作弊机制、样本分层与阶段验收标准
 - **[docs/SUBMISSION_PROTOCOL.md](docs/SUBMISSION_PROTOCOL.md)**：模型预测输出格式规范、数据锁校验规则与打分报告 Schema
-- **[splits/splits_lock.json](splits/splits_lock.json)**：零泄漏测试集锁文件（含版本号、黑名单区域与 SHA-256 清单字段）
-- **[creator_bench/](creator_bench/)**：确定性评测核心库（几何对齐、对称感知 Hungarian 匹配、0.05 mm 物理校验、T1–T6 指标计算、Scorecard 回归对比与 CLI）
-- **[tests/test_metrics.py](tests/test_metrics.py)**：核心数学公式与反作弊边界条件单元测试
+- **[splits/splits_lock.json](splits/splits_lock.json)**：已冻结（`frozen_v1.0`）的零泄漏测试集锁文件：
+  - **120 套官方 OMR 留出套装**（车辆 35 / 航空航天 25 / 建筑 20 / 机甲生物 20 / 600–2,500+ 千件压测 20），剩余 **1,253 套** 经 `ZeroLeakageGuard` 验证零重叠可用于训练；
+  - **53 个留出未见几何 LDraw `.dat` 零件（T4 Set-L）**，与 1,253 套训练集 **0 重叠**；
+  - **40 个程序化非 LDraw 外部 `.stl` 零件（T4 Set-X）**，全部按 SHA-256 锁定并附带精确功能接触锚点真值。
+- **[creator_bench/](creator_bench/)**：确定性评测核心库：
+  - 几何对齐、对称感知 Hungarian 匹配、0.05 mm 物理门控、T1–T6 指标计算、Scorecard 回归对比
+  - `ldraw.py`：完整递归 `.ldr/.mpd` 解析与导出（保留精确颜色码、`color 16` 跨子模型继承与任意连续 $3\times 3$ 旋转矩阵）
+  - `leakage.py`：`ZeroLeakageGuard` 零泄漏黑名单校验 API（供 `Creator-base` 训练数据管线直接调用）
+  - `generators/`：T4 Set-X 40 件非 LDraw `.stl` 生成器、T5-A 无损结构冗余拆分生成器、T5-B 局部可控缺陷注入器
+- **[scripts/](scripts/)**：
+  - `build_splits_lock.py`：从官方 OMR 索引可复现构建与冻结 `splits_lock.json`
+  - `fetch_benchmark_cases.py`：一键拉取 120 套锁定的 OMR 留出 `.mpd`、导出 40 件 T4 `.stl` 并自动生成 T5-A / T5-B `.ldr` 评测对
+- **[tests/](tests/)**：T1–T6 核心指标、门控防作弊、LDraw 解析往返、T4/T5 生成器与锁文件 SHA-256 单元测试
 
 ---
 
 ## 快速开始
 
 ```bash
-# 运行全部核心指标与门控单元测试（零外部依赖即可运行）
+# 1. 运行全部单元测试（零外部依赖即可运行）
 python3 -m unittest discover -s tests -v
 
-# 校验 splits_lock.json 结构与防泄漏完整性
+# 2. 校验冻结的 splits_lock.json 结构与 SHA-256 完整性
 python3 -m creator_bench.cli validate-lock splits/splits_lock.json
 
-# 运行内置自检样例并输出 Scorecard
-python3 -m creator_bench.cli self-test
+# 3. 导出 40 个 T4 Set-X 非 LDraw 外部 .stl 零件及真值接触锚点清单
+python3 -m creator_bench.cli export-t4-stl data/t4_external_stl
 
-# 对比两个检查点的 Scorecard JSON（输出回归差异表）
+# 4. 一键在本地物化 120 套锁定 OMR 留出模型 + T5-A/T5-B 评测对（输出至 gitignored 的 data/）
+python3 scripts/fetch_benchmark_cases.py --lock splits/splits_lock.json --out data/
+
+# 5. 直接评测任意 .ldr/.mpd 预测结果（T1）或审计训练集防泄漏清单
+python3 -m creator_bench.cli eval-ldr-t1 --pred pred.ldr --gt gt.ldr
+python3 -m creator_bench.cli audit-leakage --lock splits/splits_lock.json --manifest train_manifest.json
+
+# 6. 运行内置自检并对比两个检查点的 Scorecard JSON
+python3 -m creator_bench.cli self-test
 python3 -m creator_bench.cli diff baseline_scorecard.json candidate_scorecard.json
 ```
 

@@ -7,7 +7,10 @@ import json
 import sys
 from pathlib import Path
 
+from creator_bench.generators.t4_external_meshes import generate_t4_external_mesh_suite
 from creator_bench.geometry import rot_y
+from creator_bench.ldraw import parse_mpd_file
+from creator_bench.leakage import ZeroLeakageGuard
 from creator_bench.metrics import (
     evaluate_t1_case,
     evaluate_t2_case,
@@ -71,7 +74,7 @@ def _run_self_test() -> int:
                 instance_id="p1",
                 part_id="3001.dat",
                 translation_mm=(0.0, 4.8, 0.0),
-                rotation=rot_y(180.0),  # symmetric equivalent under c2_y
+                rotation=rot_y(180.0),
                 symmetry_group="c2_y",
                 aabb_min_mm=(-16.0, 0.0, -8.0),
                 aabb_max_mm=(16.0, 9.6, 8.0),
@@ -160,6 +163,17 @@ def main(argv: list[str] | None = None) -> int:
     p_diff.add_argument("baseline", type=Path)
     p_diff.add_argument("candidate", type=Path)
 
+    p_stl = sub.add_parser("export-t4-stl", help="Export 40 procedural T4 Set-X .stl parts + GT anchors")
+    p_stl.add_argument("out_dir", type=Path)
+
+    p_audit = sub.add_parser("audit-leakage", help="Audit a training manifest JSON against splits_lock.json")
+    p_audit.add_argument("--lock", type=Path, required=True)
+    p_audit.add_argument("--manifest", type=Path, required=True)
+
+    p_t1 = sub.add_parser("eval-ldr-t1", help="Evaluate a predicted .ldr/.mpd against GT .ldr/.mpd on T1")
+    p_t1.add_argument("--pred", type=Path, required=True)
+    p_t1.add_argument("--gt", type=Path, required=True)
+
     sub.add_parser("self-test", help="Run built-in T1-T6 synthetic self-test")
 
     args = parser.parse_args(argv)
@@ -180,6 +194,54 @@ def main(argv: list[str] | None = None) -> int:
         base = Scorecard.from_dict(json.loads(args.baseline.read_text(encoding="utf-8")))
         cand = Scorecard.from_dict(json.loads(args.candidate.read_text(encoding="utf-8")))
         print(diff_scorecards_markdown(base, cand))
+        return 0
+
+    if args.command == "export-t4-stl":
+        assets = generate_t4_external_mesh_suite(out_dir=args.out_dir)
+        meta = [
+            {
+                "asset_id": a.asset_id,
+                "family": a.family,
+                "sha256": a.sha256,
+                "dims_mm": list(a.dims_mm),
+                "gt_anchors": [
+                    {
+                        "position_mm": list(an.position_mm),
+                        "normal": list(an.normal),
+                        "anchor_type": an.anchor_type,
+                    }
+                    for an in a.gt_anchors
+                ],
+            }
+            for a in assets
+        ]
+        (args.out_dir / "anchors_manifest.json").write_text(
+            json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        )
+        print(f"Exported {len(assets)} T4 Set-X .stl meshes + anchors_manifest.json to {args.out_dir}")
+        return 0
+
+    if args.command == "audit-leakage":
+        guard = ZeroLeakageGuard.from_lockfile(args.lock)
+        manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
+        violations = guard.audit_manifest(
+            training_sets=manifest.get("training_sets", {}),
+            external_mesh_hashes=manifest.get("external_mesh_hashes", []),
+            image_hashes=manifest.get("image_hashes", []),
+        )
+        if not violations:
+            print(f"CLEAN: 0 leakage violations against lock {guard.lock_sha256[:12]}...")
+            return 0
+        print(f"LEAKAGE DETECTED: {len(violations)} violation(s)!")
+        for v in violations[:20]:
+            print(f"  [{v.kind}] {v.item_id}: {v.detail}")
+        return 1
+
+    if args.command == "eval-ldr-t1":
+        pred_asm = parse_mpd_file(args.pred)
+        gt_asm = parse_mpd_file(args.gt)
+        res = evaluate_t1_case(pred_asm, gt_asm)
+        print(json.dumps(res, indent=2))
         return 0
 
     if args.command == "self-test":

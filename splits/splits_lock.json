@@ -1,8 +1,18 @@
 {
   "schema_version": "1.0.0",
   "benchmark_name": "CreatorBench",
-  "status": "draft_ready_to_populate",
-  "frozen_at_utc": null,
+  "status": "frozen_v1.0",
+  "source_dataset": "huggingface:DylanRiden/sets_lego_omr_full",
+  "selection_seed": 20261223,
+  "frozen_at_utc": "2026-12-23T09:44:03Z",
+  "corpus_summary": {
+    "total_omr_sets_indexed": 1373,
+    "heldout_omr_sets_count": 120,
+    "clean_training_omr_sets_count": 1253,
+    "t4_unseen_ldraw_parts_count": 53,
+    "t4_unseen_external_meshes_count": 40,
+    "training_overlap_verified_zero": true
+  },
   "physics_policy": {
     "unit": "mm",
     "ldu_to_mm": 0.4,
@@ -11,38 +21,1315 @@
     "require_static_stability": true
   },
   "image_policy": {
-    "resolution": [640, 640],
+    "resolution": [
+      640,
+      640
+    ],
     "t1_t2_easy_views": 4,
     "t1_t2_hard_views": 1,
     "t3_alignment_views": 24,
     "t3_human_calibration_count": 20
   },
   "zero_leakage_exclusions": {
-    "excluded_ldraw_part_ids": [],
-    "excluded_external_mesh_hashes": [],
+    "excluded_ldraw_part_ids": [
+      "14696.dat",
+      "15444.dat",
+      "15561.dat",
+      "16599.dat",
+      "191936d.dat",
+      "195075b.dat",
+      "2579.dat",
+      "2580.dat",
+      "2619.dat",
+      "26910.dat",
+      "26912.dat",
+      "26913.dat",
+      "27257.dat",
+      "2742.dat",
+      "30124b.dat",
+      "30285.dat",
+      "30373.dat",
+      "3145.dat",
+      "32061.dat",
+      "3228a.dat",
+      "35578.dat",
+      "3587.dat",
+      "397.dat",
+      "4094b.dat",
+      "421.dat",
+      "4220.dat",
+      "44572.dat",
+      "47405.dat",
+      "47406.dat",
+      "51523.dat",
+      "53178.dat",
+      "53551.dat",
+      "57028d.dat",
+      "57900.dat",
+      "58147.dat",
+      "58148.dat",
+      "58149.dat",
+      "58150.dat",
+      "60800b.dat",
+      "63324.dat",
+      "63327.dat",
+      "63971.dat",
+      "64290.dat",
+      "64847.dat",
+      "71016.dat",
+      "73081.dat",
+      "758.dat",
+      "820675a.dat",
+      "88422.dat",
+      "92259.dat",
+      "9244.dat",
+      "92579.dat",
+      "96491.dat"
+    ],
+    "excluded_external_mesh_hashes": [
+      "8d58d37ea20ac90fac5c990132907fc9b292739e168844d946da1b46fab208fb",
+      "4f63f414fcce46d31d09b59bda50e676e0f9cee5ee5bf1b1e6c1cd1e68b70794",
+      "42e16fba2685892c8fbb382a165ddafac93758bed4f959a439b703d867fdf500",
+      "8564215ce830425101dbbc1ba3f9ec8e6ef057bc56bd29d2b69fc644b5cc04a2",
+      "74bd9160ea2b0627073663d6e8f9a90d97a910db120c2950df1237048f653904",
+      "9ff60c13c8759c3a8e5701072624fe3cba2f0b9ca8d3839e664666eed89e5071",
+      "c6951b152e17005f37e6a518e7284012d6976ff178ffde1a716490a5f931fa24",
+      "1c05216db27800a98e3521e4aa76921d025c3d21ff041a2b578dea9b93863f5b",
+      "e5cd46da104c4f1f80a0f1a8fa133e2f34673e650a5360afedc452395f60eedc",
+      "4f8f4bc2c01c1a0ce5222a37bce304bce15f90bac25c55deebced30f00725cd8",
+      "cd5c0748199a63261502908829c97f75f117cd5c1cffeda4c6560be66b9f9f7f",
+      "57aef09a12f97301d116aabb896ea92bba5c4af6563f213eb6d52ab20dfb6b67",
+      "6a0e9947c06d9051353678512c1d31bfe1e6c0d55c3a9e164746c9d27cba1d49",
+      "62be50dcfe27a415768d2efcf9f688c0657a0e7069857c89ddecdef37edbc9be",
+      "e117056bb3279ed10c07fd7e0ce2fb59e3b7dde8b608a2241228716a01b86539",
+      "2210439ec75abe66ed1bb93a50a2a3ca85aa45d0ddbe6e744950ecccb2e251fa",
+      "59f40e10b62e6e83aa4c77113217a83fe1f14e28fcc3cb20ab42c5c253168795",
+      "6b86a320a4bb4ac419cfca6841001544a30261c9918e1cf5e66a05a71693249e",
+      "2f5742944629866a6a42420dbf47d13b6c0106d905ad45c1f6374a6efce5c821",
+      "f3506564a285db25ab3b3cdc194289bdc9697de1a8f68dec959a7c4c58ce3f98",
+      "d21d833b6ca2e6484d9157945f9e78ab3fe076293480c2587f8d74260bc63ac4",
+      "01989061a0777d96b8b5c30058aaa6e97af788118b3cd8b7f80cca90d981795f",
+      "6da0acc2111fa7cb4449f0777db6f9f1c69cb4d8f8ef1b105ce24108d75c5595",
+      "32d2e164705bc1507634ad023367152018ee6874d642ccd8c90dd333d53c6805",
+      "35ad06723537298fbdbd26d94b8a0ff9b90a839b87685192855af0f554e9d9e2",
+      "948c256bf19b0a8fa6d74a9beee59ddfa9324e5daf70369c9177d98acbf74cd5",
+      "418da9b5f2bd8a10a92c070f5751dc28c1674b18f504ab2db15dfba2182a6259",
+      "55eb5cc10027f440c04efd387d2ed6485492b3ff1017092280f101a61a0c4b81",
+      "d063188c9bcf1cbdbcf2d1ce387edabe01005d00f0095c837f9de3725f9a7cce",
+      "b04aaaad3d3a60053d096712ba90ec71f77455d9b282cd12833ee6c3797bface",
+      "929f7e59d52e66b064ed1b088009a281b9d50eac9c5626f40b47c71dad5005f5",
+      "9ba3a85dc510fb7a8ac7d223e31e66276af23ea4138406df88bbb85f06d9a5ff",
+      "938ce7c8d5a02a68a80c6538c2ff9169614e4c25c7e18e029c80f37ea8bf5ebe",
+      "7066d52abc855cf9f8e1dc99a933369e15147e06f56f412005e61690e2d3cd85",
+      "7e97ca86f2ed0c18456adba1556a558f55dc8b8580dc40b0cf894097b1434324",
+      "dcb9e59f872ccb20677d9925c31698020197c284ced1caa1098726e94c8ef150",
+      "a22ccecee60b02da3f75de7bf15f651a3ce89f53f7b8d7e5987e7038294f462e",
+      "836ff1b47819efa3ee8c739476db367d4d46cafb11ed1b8d3a0ce55e3adb3e88",
+      "6afb3b4a13a92c53edfb8ca8c789eb14d419bcec2db9f3a71c5013642526a546",
+      "c0ed80f37cc3a60561debfd45b90fb9fbfc57fc20d9b221fc869f708dbf0117d"
+    ],
+    "t4_external_mesh_manifest": [
+      {
+        "asset_id": "ext_coupler_01",
+        "family": "polygonal_coupler",
+        "sha256": "8d58d37ea20ac90fac5c990132907fc9b292739e168844d946da1b46fab208fb"
+      },
+      {
+        "asset_id": "ext_coupler_02",
+        "family": "polygonal_coupler",
+        "sha256": "4f63f414fcce46d31d09b59bda50e676e0f9cee5ee5bf1b1e6c1cd1e68b70794"
+      },
+      {
+        "asset_id": "ext_coupler_03",
+        "family": "polygonal_coupler",
+        "sha256": "42e16fba2685892c8fbb382a165ddafac93758bed4f959a439b703d867fdf500"
+      },
+      {
+        "asset_id": "ext_coupler_04",
+        "family": "polygonal_coupler",
+        "sha256": "8564215ce830425101dbbc1ba3f9ec8e6ef057bc56bd29d2b69fc644b5cc04a2"
+      },
+      {
+        "asset_id": "ext_coupler_05",
+        "family": "polygonal_coupler",
+        "sha256": "74bd9160ea2b0627073663d6e8f9a90d97a910db120c2950df1237048f653904"
+      },
+      {
+        "asset_id": "ext_coupler_06",
+        "family": "polygonal_coupler",
+        "sha256": "9ff60c13c8759c3a8e5701072624fe3cba2f0b9ca8d3839e664666eed89e5071"
+      },
+      {
+        "asset_id": "ext_coupler_07",
+        "family": "polygonal_coupler",
+        "sha256": "c6951b152e17005f37e6a518e7284012d6976ff178ffde1a716490a5f931fa24"
+      },
+      {
+        "asset_id": "ext_coupler_08",
+        "family": "polygonal_coupler",
+        "sha256": "1c05216db27800a98e3521e4aa76921d025c3d21ff041a2b578dea9b93863f5b"
+      },
+      {
+        "asset_id": "ext_dovetail_01",
+        "family": "dovetail_block",
+        "sha256": "e5cd46da104c4f1f80a0f1a8fa133e2f34673e650a5360afedc452395f60eedc"
+      },
+      {
+        "asset_id": "ext_dovetail_02",
+        "family": "dovetail_block",
+        "sha256": "4f8f4bc2c01c1a0ce5222a37bce304bce15f90bac25c55deebced30f00725cd8"
+      },
+      {
+        "asset_id": "ext_dovetail_03",
+        "family": "dovetail_block",
+        "sha256": "cd5c0748199a63261502908829c97f75f117cd5c1cffeda4c6560be66b9f9f7f"
+      },
+      {
+        "asset_id": "ext_dovetail_04",
+        "family": "dovetail_block",
+        "sha256": "57aef09a12f97301d116aabb896ea92bba5c4af6563f213eb6d52ab20dfb6b67"
+      },
+      {
+        "asset_id": "ext_dovetail_05",
+        "family": "dovetail_block",
+        "sha256": "6a0e9947c06d9051353678512c1d31bfe1e6c0d55c3a9e164746c9d27cba1d49"
+      },
+      {
+        "asset_id": "ext_dovetail_06",
+        "family": "dovetail_block",
+        "sha256": "62be50dcfe27a415768d2efcf9f688c0657a0e7069857c89ddecdef37edbc9be"
+      },
+      {
+        "asset_id": "ext_dovetail_07",
+        "family": "dovetail_block",
+        "sha256": "e117056bb3279ed10c07fd7e0ce2fb59e3b7dde8b608a2241228716a01b86539"
+      },
+      {
+        "asset_id": "ext_dovetail_08",
+        "family": "dovetail_block",
+        "sha256": "2210439ec75abe66ed1bb93a50a2a3ca85aa45d0ddbe6e744950ecccb2e251fa"
+      },
+      {
+        "asset_id": "ext_wedge_01",
+        "family": "chamfer_wedge",
+        "sha256": "59f40e10b62e6e83aa4c77113217a83fe1f14e28fcc3cb20ab42c5c253168795"
+      },
+      {
+        "asset_id": "ext_wedge_02",
+        "family": "chamfer_wedge",
+        "sha256": "6b86a320a4bb4ac419cfca6841001544a30261c9918e1cf5e66a05a71693249e"
+      },
+      {
+        "asset_id": "ext_wedge_03",
+        "family": "chamfer_wedge",
+        "sha256": "2f5742944629866a6a42420dbf47d13b6c0106d905ad45c1f6374a6efce5c821"
+      },
+      {
+        "asset_id": "ext_wedge_04",
+        "family": "chamfer_wedge",
+        "sha256": "f3506564a285db25ab3b3cdc194289bdc9697de1a8f68dec959a7c4c58ce3f98"
+      },
+      {
+        "asset_id": "ext_wedge_05",
+        "family": "chamfer_wedge",
+        "sha256": "d21d833b6ca2e6484d9157945f9e78ab3fe076293480c2587f8d74260bc63ac4"
+      },
+      {
+        "asset_id": "ext_wedge_06",
+        "family": "chamfer_wedge",
+        "sha256": "01989061a0777d96b8b5c30058aaa6e97af788118b3cd8b7f80cca90d981795f"
+      },
+      {
+        "asset_id": "ext_wedge_07",
+        "family": "chamfer_wedge",
+        "sha256": "6da0acc2111fa7cb4449f0777db6f9f1c69cb4d8f8ef1b105ce24108d75c5595"
+      },
+      {
+        "asset_id": "ext_wedge_08",
+        "family": "chamfer_wedge",
+        "sha256": "32d2e164705bc1507634ad023367152018ee6874d642ccd8c90dd333d53c6805"
+      },
+      {
+        "asset_id": "ext_lbracket_01",
+        "family": "l_bracket",
+        "sha256": "35ad06723537298fbdbd26d94b8a0ff9b90a839b87685192855af0f554e9d9e2"
+      },
+      {
+        "asset_id": "ext_lbracket_02",
+        "family": "l_bracket",
+        "sha256": "948c256bf19b0a8fa6d74a9beee59ddfa9324e5daf70369c9177d98acbf74cd5"
+      },
+      {
+        "asset_id": "ext_lbracket_03",
+        "family": "l_bracket",
+        "sha256": "418da9b5f2bd8a10a92c070f5751dc28c1674b18f504ab2db15dfba2182a6259"
+      },
+      {
+        "asset_id": "ext_lbracket_04",
+        "family": "l_bracket",
+        "sha256": "55eb5cc10027f440c04efd387d2ed6485492b3ff1017092280f101a61a0c4b81"
+      },
+      {
+        "asset_id": "ext_lbracket_05",
+        "family": "l_bracket",
+        "sha256": "d063188c9bcf1cbdbcf2d1ce387edabe01005d00f0095c837f9de3725f9a7cce"
+      },
+      {
+        "asset_id": "ext_lbracket_06",
+        "family": "l_bracket",
+        "sha256": "b04aaaad3d3a60053d096712ba90ec71f77455d9b282cd12833ee6c3797bface"
+      },
+      {
+        "asset_id": "ext_lbracket_07",
+        "family": "l_bracket",
+        "sha256": "929f7e59d52e66b064ed1b088009a281b9d50eac9c5626f40b47c71dad5005f5"
+      },
+      {
+        "asset_id": "ext_lbracket_08",
+        "family": "l_bracket",
+        "sha256": "9ba3a85dc510fb7a8ac7d223e31e66276af23ea4138406df88bbb85f06d9a5ff"
+      },
+      {
+        "asset_id": "ext_tslot_01",
+        "family": "tslot_block",
+        "sha256": "938ce7c8d5a02a68a80c6538c2ff9169614e4c25c7e18e029c80f37ea8bf5ebe"
+      },
+      {
+        "asset_id": "ext_tslot_02",
+        "family": "tslot_block",
+        "sha256": "7066d52abc855cf9f8e1dc99a933369e15147e06f56f412005e61690e2d3cd85"
+      },
+      {
+        "asset_id": "ext_tslot_03",
+        "family": "tslot_block",
+        "sha256": "7e97ca86f2ed0c18456adba1556a558f55dc8b8580dc40b0cf894097b1434324"
+      },
+      {
+        "asset_id": "ext_tslot_04",
+        "family": "tslot_block",
+        "sha256": "dcb9e59f872ccb20677d9925c31698020197c284ced1caa1098726e94c8ef150"
+      },
+      {
+        "asset_id": "ext_tslot_05",
+        "family": "tslot_block",
+        "sha256": "a22ccecee60b02da3f75de7bf15f651a3ce89f53f7b8d7e5987e7038294f462e"
+      },
+      {
+        "asset_id": "ext_tslot_06",
+        "family": "tslot_block",
+        "sha256": "836ff1b47819efa3ee8c739476db367d4d46cafb11ed1b8d3a0ce55e3adb3e88"
+      },
+      {
+        "asset_id": "ext_tslot_07",
+        "family": "tslot_block",
+        "sha256": "6afb3b4a13a92c53edfb8ca8c789eb14d419bcec2db9f3a71c5013642526a546"
+      },
+      {
+        "asset_id": "ext_tslot_08",
+        "family": "tslot_block",
+        "sha256": "c0ed80f37cc3a60561debfd45b90fb9fbfc57fc20d9b221fc869f708dbf0117d"
+      }
+    ],
     "heldout_omr_set_ids": {
-      "vehicles": [],
-      "aircraft_space": [],
-      "architecture": [],
-      "mechs_creatures": [],
-      "large_scale_600_plus": []
+      "vehicles": [
+        "10158-1",
+        "10170-1",
+        "1477-1",
+        "167-1",
+        "31027-1",
+        "3183-1",
+        "3221-1",
+        "3442-1",
+        "40190-1",
+        "40192-1",
+        "42036-1",
+        "6357-1",
+        "6361-1",
+        "6480-1",
+        "6503-1",
+        "6526-1",
+        "6530-1",
+        "6601-1",
+        "6652-1",
+        "6677-1",
+        "6678-1",
+        "6680-1",
+        "75892-1",
+        "7632-1",
+        "7801-1",
+        "8134-1",
+        "8193-1",
+        "8194-1",
+        "8259-1",
+        "8260-1",
+        "8418-1",
+        "8663-1",
+        "8840-1",
+        "8848-1",
+        "9094-1"
+      ],
+      "aircraft_space": [
+        "1702-1",
+        "3178-1",
+        "358-1",
+        "4487-1",
+        "5982-1",
+        "6346-1",
+        "6482-1",
+        "6626-1",
+        "6781-1",
+        "6822-1",
+        "6841-1",
+        "6844-1",
+        "6870-1",
+        "6880-1",
+        "6886-1",
+        "6893-1",
+        "6896-1",
+        "6901-1",
+        "6955-1",
+        "6984-1",
+        "7150-1",
+        "8099-1",
+        "8202-1",
+        "918-1",
+        "9394-1"
+      ],
+      "architecture": [
+        "1210-2",
+        "21013-1",
+        "21016-1",
+        "21018-1",
+        "21022-1",
+        "21041-1",
+        "31009-1",
+        "3187-1",
+        "374-1",
+        "3796-1",
+        "3934-1",
+        "40141-1",
+        "41092-1",
+        "60101-1",
+        "6073-1",
+        "6102-1",
+        "6369-1",
+        "6402-1",
+        "6861-2",
+        "894-1"
+      ],
+      "mechs_creatures": [
+        "30054-1",
+        "30285-1",
+        "31088-1",
+        "40354-1",
+        "40431-1",
+        "4489-1",
+        "4495-1",
+        "5764-1",
+        "5934-1",
+        "6043-1",
+        "6516-1",
+        "6599-1",
+        "6615-1",
+        "6679-1",
+        "6951-1",
+        "7106-1",
+        "7269-1",
+        "7657-1",
+        "8182-1",
+        "8642-1"
+      ],
+      "large_scale_600_plus": [
+        "10175-1",
+        "10214-1",
+        "10240-1",
+        "10270-1",
+        "3315-1",
+        "42000-1",
+        "42024-1",
+        "42049-1",
+        "42052-1",
+        "42124-1",
+        "6399-1",
+        "70814-1",
+        "70816-1",
+        "75253-1",
+        "7637-1",
+        "8154-1",
+        "8245-1",
+        "8275-1",
+        "8855-1",
+        "8859-1"
+      ]
+    },
+    "heldout_omr_set_catalog": {
+      "vehicles": [
+        {
+          "set_num": "10158-1",
+          "name": "High Speed Train Car",
+          "year": "2004",
+          "theme_id": "105",
+          "parsed_instances": 165
+        },
+        {
+          "set_num": "10170-1",
+          "name": "TTX Intermodal Double-Stack Car",
+          "year": "2005",
+          "theme_id": "236",
+          "parsed_instances": 240
+        },
+        {
+          "set_num": "1477-1",
+          "name": "Red Race Car Number 3",
+          "year": "1991",
+          "theme_id": "67",
+          "parsed_instances": 45
+        },
+        {
+          "set_num": "167-1",
+          "name": "Loading Ramp and Car Transport Wagon",
+          "year": "1978",
+          "theme_id": "235",
+          "parsed_instances": 114
+        },
+        {
+          "set_num": "31027-1",
+          "name": "Blue Racer",
+          "year": "2015",
+          "theme_id": "672",
+          "parsed_instances": 55
+        },
+        {
+          "set_num": "3183-1",
+          "name": "Stephanie's Cool Convertible",
+          "year": "2012",
+          "theme_id": "494",
+          "parsed_instances": 143
+        },
+        {
+          "set_num": "3221-1",
+          "name": "LEGO Truck",
+          "year": "2010",
+          "theme_id": "63",
+          "parsed_instances": 288
+        },
+        {
+          "set_num": "3442-1",
+          "name": "LEGOLAND California Truck",
+          "year": "1998",
+          "theme_id": "50",
+          "parsed_instances": 110
+        },
+        {
+          "set_num": "40190-1",
+          "name": "F138",
+          "year": "2014",
+          "theme_id": "598",
+          "parsed_instances": 85
+        },
+        {
+          "set_num": "40192-1",
+          "name": "250 GTO",
+          "year": "2014",
+          "theme_id": "598",
+          "parsed_instances": 40
+        },
+        {
+          "set_num": "42036-1",
+          "name": "Street Motorcycle",
+          "year": "2015",
+          "theme_id": "1",
+          "parsed_instances": 447
+        },
+        {
+          "set_num": "6357-1",
+          "name": "Stunt 'Copter N' Truck",
+          "year": "1988",
+          "theme_id": "67",
+          "parsed_instances": 192
+        },
+        {
+          "set_num": "6361-1",
+          "name": "Mobile Crane",
+          "year": "1986",
+          "theme_id": "67",
+          "parsed_instances": 170
+        },
+        {
+          "set_num": "6480-1",
+          "name": "Hook and Ladder Truck",
+          "year": "1986",
+          "theme_id": "67",
+          "parsed_instances": 164
+        },
+        {
+          "set_num": "6503-1",
+          "name": "Sprint Racer",
+          "year": "1988",
+          "theme_id": "67",
+          "parsed_instances": 38
+        },
+        {
+          "set_num": "6526-1",
+          "name": "Red Line Racer",
+          "year": "1989",
+          "theme_id": "67",
+          "parsed_instances": 53
+        },
+        {
+          "set_num": "6530-1",
+          "name": "Sport Coupe",
+          "year": "1990",
+          "theme_id": "67",
+          "parsed_instances": 49
+        },
+        {
+          "set_num": "6601-1",
+          "name": "Ice Cream Cart",
+          "year": "1985",
+          "theme_id": "67",
+          "parsed_instances": 36
+        },
+        {
+          "set_num": "6652-1",
+          "name": "Construction Truck",
+          "year": "1983",
+          "theme_id": "67",
+          "parsed_instances": 51
+        },
+        {
+          "set_num": "6677-1",
+          "name": "Motocross Racing",
+          "year": "1986",
+          "theme_id": "67",
+          "parsed_instances": 197
+        },
+        {
+          "set_num": "6678-1",
+          "name": "Excavator",
+          "year": "1980",
+          "theme_id": "67",
+          "parsed_instances": 69
+        },
+        {
+          "set_num": "6680-1",
+          "name": "Ambulance",
+          "year": "1981",
+          "theme_id": "67",
+          "parsed_instances": 76
+        },
+        {
+          "set_num": "75892-1",
+          "name": "McLaren Senna",
+          "year": "2019",
+          "theme_id": "601",
+          "parsed_instances": 296
+        },
+        {
+          "set_num": "7632-1",
+          "name": "Crawler Crane",
+          "year": "2009",
+          "theme_id": "56",
+          "parsed_instances": 569
+        },
+        {
+          "set_num": "7801-1",
+          "name": "Rally Racer",
+          "year": "2009",
+          "theme_id": "112",
+          "parsed_instances": 41
+        },
+        {
+          "set_num": "8134-1",
+          "name": "Night Crusher",
+          "year": "2007",
+          "theme_id": "112",
+          "parsed_instances": 261
+        },
+        {
+          "set_num": "8193-1",
+          "name": "Blue Bullet",
+          "year": "2010",
+          "theme_id": "112",
+          "parsed_instances": 49
+        },
+        {
+          "set_num": "8194-1",
+          "name": "Nitro Muscle",
+          "year": "2010",
+          "theme_id": "112",
+          "parsed_instances": 46
+        },
+        {
+          "set_num": "8259-1",
+          "name": "Mini Bulldozer",
+          "year": "2009",
+          "theme_id": "1",
+          "parsed_instances": 139
+        },
+        {
+          "set_num": "8260-1",
+          "name": "Tractor",
+          "year": "2009",
+          "theme_id": "1",
+          "parsed_instances": 104
+        },
+        {
+          "set_num": "8418-1",
+          "name": "Mini Loader",
+          "year": "2005",
+          "theme_id": "1",
+          "parsed_instances": 63
+        },
+        {
+          "set_num": "8663-1",
+          "name": "Fat Trax",
+          "year": "2006",
+          "theme_id": "112",
+          "parsed_instances": 41
+        },
+        {
+          "set_num": "8840-1",
+          "name": "Rally Shock n' Roll Racer",
+          "year": "1991",
+          "theme_id": "1",
+          "parsed_instances": 216
+        },
+        {
+          "set_num": "8848-1",
+          "name": "Power Truck",
+          "year": "1981",
+          "theme_id": "4",
+          "parsed_instances": 388
+        },
+        {
+          "set_num": "9094-1",
+          "name": "Star Striker",
+          "year": "2012",
+          "theme_id": "112",
+          "parsed_instances": 83
+        }
+      ],
+      "aircraft_space": [
+        {
+          "set_num": "1702-1",
+          "name": "Fire Fighter 4 x 4",
+          "year": "1994",
+          "theme_id": "67",
+          "parsed_instances": 63
+        },
+        {
+          "set_num": "3178-1",
+          "name": "Seaplane",
+          "year": "2010",
+          "theme_id": "59",
+          "parsed_instances": 107
+        },
+        {
+          "set_num": "358-1",
+          "name": "Rocket Base",
+          "year": "1973",
+          "theme_id": "422",
+          "parsed_instances": 285
+        },
+        {
+          "set_num": "4487-1",
+          "name": "Jedi Starfighter & Slave I",
+          "year": "2003",
+          "theme_id": "158",
+          "parsed_instances": 49
+        },
+        {
+          "set_num": "5982-1",
+          "name": "Smash 'n' Grab",
+          "year": "2010",
+          "theme_id": "141",
+          "parsed_instances": 167
+        },
+        {
+          "set_num": "6346-1",
+          "name": "Shuttle Launching Crew",
+          "year": "1992",
+          "theme_id": "67",
+          "parsed_instances": 542
+        },
+        {
+          "set_num": "6482-1",
+          "name": "Rescue Helicopter",
+          "year": "1989",
+          "theme_id": "67",
+          "parsed_instances": 218
+        },
+        {
+          "set_num": "6626-1",
+          "name": "Rescue Helicopter",
+          "year": "1981",
+          "theme_id": "67",
+          "parsed_instances": 36
+        },
+        {
+          "set_num": "6781-1",
+          "name": "SP-Striker",
+          "year": "1989",
+          "theme_id": "139",
+          "parsed_instances": 239
+        },
+        {
+          "set_num": "6822-1",
+          "name": "Space Digger",
+          "year": "1981",
+          "theme_id": "130",
+          "parsed_instances": 41
+        },
+        {
+          "set_num": "6841-1",
+          "name": "Mineral Detector",
+          "year": "1980",
+          "theme_id": "130",
+          "parsed_instances": 50
+        },
+        {
+          "set_num": "6844-1",
+          "name": "Seismologic Vehicle (Sismobile)",
+          "year": "1983",
+          "theme_id": "130",
+          "parsed_instances": 52
+        },
+        {
+          "set_num": "6870-1",
+          "name": "Space Probe Launcher",
+          "year": "1981",
+          "theme_id": "130",
+          "parsed_instances": 68
+        },
+        {
+          "set_num": "6880-1",
+          "name": "Surface Explorer",
+          "year": "1982",
+          "theme_id": "130",
+          "parsed_instances": 79
+        },
+        {
+          "set_num": "6886-1",
+          "name": "Galactic Peace Keeper",
+          "year": "1989",
+          "theme_id": "139",
+          "parsed_instances": 137
+        },
+        {
+          "set_num": "6893-1",
+          "name": "Orion II Hyperspace",
+          "year": "1987",
+          "theme_id": "132",
+          "parsed_instances": 176
+        },
+        {
+          "set_num": "6896-1",
+          "name": "Celestial Forager",
+          "year": "1990",
+          "theme_id": "136",
+          "parsed_instances": 98
+        },
+        {
+          "set_num": "6901-1",
+          "name": "Mobile Lab",
+          "year": "1980",
+          "theme_id": "130",
+          "parsed_instances": 153
+        },
+        {
+          "set_num": "6955-1",
+          "name": "Space Lock-Up Isolation Base",
+          "year": "1989",
+          "theme_id": "139",
+          "parsed_instances": 260
+        },
+        {
+          "set_num": "6984-1",
+          "name": "Galactic Mediator",
+          "year": "1992",
+          "theme_id": "140",
+          "parsed_instances": 400
+        },
+        {
+          "set_num": "7150-1",
+          "name": "TIE Fighter & Y-wing",
+          "year": "1999",
+          "theme_id": "158",
+          "parsed_instances": 360
+        },
+        {
+          "set_num": "8099-1",
+          "name": "Midi-Scale Imperial Star Destroyer",
+          "year": "2010",
+          "theme_id": "158",
+          "parsed_instances": 418
+        },
+        {
+          "set_num": "8202-1",
+          "name": "Blast Off Chopper with Bungee Cord Power!",
+          "year": "1998",
+          "theme_id": "3",
+          "parsed_instances": 354
+        },
+        {
+          "set_num": "918-1",
+          "name": "Space Transport",
+          "year": "1979",
+          "theme_id": "130",
+          "parsed_instances": 92
+        },
+        {
+          "set_num": "9394-1",
+          "name": "Jet Plane",
+          "year": "2012",
+          "theme_id": "1",
+          "parsed_instances": 508
+        }
+      ],
+      "architecture": [
+        {
+          "set_num": "1210-2",
+          "name": "Small Store Set",
+          "year": "1955",
+          "theme_id": "372",
+          "parsed_instances": 120
+        },
+        {
+          "set_num": "21013-1",
+          "name": "Big Ben",
+          "year": "2012",
+          "theme_id": "252",
+          "parsed_instances": 238
+        },
+        {
+          "set_num": "21016-1",
+          "name": "Sungnyemun",
+          "year": "2012",
+          "theme_id": "252",
+          "parsed_instances": 325
+        },
+        {
+          "set_num": "21018-1",
+          "name": "United Nations Headquarters",
+          "year": "2013",
+          "theme_id": "252",
+          "parsed_instances": 423
+        },
+        {
+          "set_num": "21022-1",
+          "name": "Lincoln Memorial",
+          "year": "2015",
+          "theme_id": "252",
+          "parsed_instances": 261
+        },
+        {
+          "set_num": "21041-1",
+          "name": "Great Wall of China",
+          "year": "2018",
+          "theme_id": "252",
+          "parsed_instances": 515
+        },
+        {
+          "set_num": "31009-1",
+          "name": "Small Cottage",
+          "year": "2013",
+          "theme_id": "672",
+          "parsed_instances": 260
+        },
+        {
+          "set_num": "3187-1",
+          "name": "Butterfly Beauty Shop",
+          "year": "2012",
+          "theme_id": "494",
+          "parsed_instances": 494
+        },
+        {
+          "set_num": "374-1",
+          "name": "Fire Station",
+          "year": "1978",
+          "theme_id": "67",
+          "parsed_instances": 363
+        },
+        {
+          "set_num": "3796-1",
+          "name": "Small Bakery",
+          "year": "1986",
+          "theme_id": "390",
+          "parsed_instances": 76
+        },
+        {
+          "set_num": "3934-1",
+          "name": "Mia's Puppy House",
+          "year": "2012",
+          "theme_id": "494",
+          "parsed_instances": 166
+        },
+        {
+          "set_num": "40141-1",
+          "name": "Bricktober Hotel",
+          "year": "2015",
+          "theme_id": "157",
+          "parsed_instances": 203
+        },
+        {
+          "set_num": "41092-1",
+          "name": "Stephanie's Pizzeria",
+          "year": "2015",
+          "theme_id": "494",
+          "parsed_instances": 209
+        },
+        {
+          "set_num": "60101-1",
+          "name": "Airport Cargo Plane",
+          "year": "2016",
+          "theme_id": "53",
+          "parsed_instances": 345
+        },
+        {
+          "set_num": "6073-1",
+          "name": "Knight's Castle",
+          "year": "1984",
+          "theme_id": "187",
+          "parsed_instances": 581
+        },
+        {
+          "set_num": "6102-1",
+          "name": "Castle Mini Figures",
+          "year": "1985",
+          "theme_id": "186",
+          "parsed_instances": 72
+        },
+        {
+          "set_num": "6369-1",
+          "name": "Garage",
+          "year": "1985",
+          "theme_id": "67",
+          "parsed_instances": 143
+        },
+        {
+          "set_num": "6402-1",
+          "name": "Sidewalk Cafe",
+          "year": "1994",
+          "theme_id": "90",
+          "parsed_instances": 59
+        },
+        {
+          "set_num": "6861-2",
+          "name": "Super Model Building Instruction",
+          "year": "1993",
+          "theme_id": "129",
+          "parsed_instances": 189
+        },
+        {
+          "set_num": "894-1",
+          "name": "Mobile Ground Tracking Station",
+          "year": "1979",
+          "theme_id": "130",
+          "parsed_instances": 85
+        }
+      ],
+      "mechs_creatures": [
+        {
+          "set_num": "30054-1",
+          "name": "AT-ST",
+          "year": "2011",
+          "theme_id": "158",
+          "parsed_instances": 44
+        },
+        {
+          "set_num": "30285-1",
+          "name": "Tiger",
+          "year": "2015",
+          "theme_id": "22",
+          "parsed_instances": 102
+        },
+        {
+          "set_num": "31088-1",
+          "name": "Deep Sea Creatures",
+          "year": "2019",
+          "theme_id": "672",
+          "parsed_instances": 242
+        },
+        {
+          "set_num": "40354-1",
+          "name": "Dragon Dance Guy",
+          "year": "2019",
+          "theme_id": "610",
+          "parsed_instances": 194
+        },
+        {
+          "set_num": "40431-1",
+          "name": "BB-8",
+          "year": "2020",
+          "theme_id": "694",
+          "parsed_instances": 169
+        },
+        {
+          "set_num": "4489-1",
+          "name": "AT-AT - Mini",
+          "year": "2003",
+          "theme_id": "158",
+          "parsed_instances": 82
+        },
+        {
+          "set_num": "4495-1",
+          "name": "AT-TE - Mini",
+          "year": "2004",
+          "theme_id": "158",
+          "parsed_instances": 69
+        },
+        {
+          "set_num": "5764-1",
+          "name": "Rescue Robot",
+          "year": "2011",
+          "theme_id": "672",
+          "parsed_instances": 145
+        },
+        {
+          "set_num": "5934-1",
+          "name": "Dino Explorer",
+          "year": "2000",
+          "theme_id": "298",
+          "parsed_instances": 115
+        },
+        {
+          "set_num": "6043-1",
+          "name": "Dragon Defender",
+          "year": "1993",
+          "theme_id": "190",
+          "parsed_instances": 169
+        },
+        {
+          "set_num": "6516-1",
+          "name": "Moon Walker",
+          "year": "1995",
+          "theme_id": "88",
+          "parsed_instances": 42
+        },
+        {
+          "set_num": "6599-1",
+          "name": "Shark Attack",
+          "year": "1997",
+          "theme_id": "86",
+          "parsed_instances": 66
+        },
+        {
+          "set_num": "6615-1",
+          "name": "Eagle Stunt Flyer",
+          "year": "1996",
+          "theme_id": "67",
+          "parsed_instances": 81
+        },
+        {
+          "set_num": "6679-1",
+          "name": "Dark Shark",
+          "year": "1991",
+          "theme_id": "67",
+          "parsed_instances": 85
+        },
+        {
+          "set_num": "6951-1",
+          "name": "Robot Command Center",
+          "year": "1984",
+          "theme_id": "130",
+          "parsed_instances": 321
+        },
+        {
+          "set_num": "7106-1",
+          "name": "Droid Escape",
+          "year": "2001",
+          "theme_id": "158",
+          "parsed_instances": 49
+        },
+        {
+          "set_num": "7269-1",
+          "name": "Scorpion",
+          "year": "2005",
+          "theme_id": "204",
+          "parsed_instances": 37
+        },
+        {
+          "set_num": "7657-1",
+          "name": "AT-ST",
+          "year": "2007",
+          "theme_id": "158",
+          "parsed_instances": 269
+        },
+        {
+          "set_num": "8182-1",
+          "name": "Monster Crushers",
+          "year": "2009",
+          "theme_id": "112",
+          "parsed_instances": 386
+        },
+        {
+          "set_num": "8642-1",
+          "name": "Monster Crusher",
+          "year": "2005",
+          "theme_id": "112",
+          "parsed_instances": 42
+        }
+      ],
+      "large_scale_600_plus": [
+        {
+          "set_num": "10175-1",
+          "name": "Vader's TIE Advanced",
+          "year": "2006",
+          "theme_id": "171",
+          "parsed_instances": 821
+        },
+        {
+          "set_num": "10214-1",
+          "name": "Tower Bridge",
+          "year": "2010",
+          "theme_id": "673",
+          "parsed_instances": 1645
+        },
+        {
+          "set_num": "10240-1",
+          "name": "Red Five X-Wing Starfighter",
+          "year": "2013",
+          "theme_id": "171",
+          "parsed_instances": 1171
+        },
+        {
+          "set_num": "10270-1",
+          "name": "Bookshop",
+          "year": "2020",
+          "theme_id": "155",
+          "parsed_instances": 2539
+        },
+        {
+          "set_num": "3315-1",
+          "name": "Olivia's House",
+          "year": "2012",
+          "theme_id": "494",
+          "parsed_instances": 825
+        },
+        {
+          "set_num": "42000-1",
+          "name": "Grand Prix Racer",
+          "year": "2013",
+          "theme_id": "1",
+          "parsed_instances": 1377
+        },
+        {
+          "set_num": "42024-1",
+          "name": "Container Truck",
+          "year": "2014",
+          "theme_id": "1",
+          "parsed_instances": 958
+        },
+        {
+          "set_num": "42049-1",
+          "name": "Mine Loader",
+          "year": "2016",
+          "theme_id": "1",
+          "parsed_instances": 667
+        },
+        {
+          "set_num": "42052-1",
+          "name": "Heavy Lift Helicopter",
+          "year": "2016",
+          "theme_id": "1",
+          "parsed_instances": 1742
+        },
+        {
+          "set_num": "42124-1",
+          "name": "Off-Road Buggy",
+          "year": "2021",
+          "theme_id": "1",
+          "parsed_instances": 2073
+        },
+        {
+          "set_num": "6399-1",
+          "name": "Airport Shuttle",
+          "year": "1990",
+          "theme_id": "67",
+          "parsed_instances": 788
+        },
+        {
+          "set_num": "70814-1",
+          "name": "Emmet's Construct-o-Mech",
+          "year": "2014",
+          "theme_id": "578",
+          "parsed_instances": 832
+        },
+        {
+          "set_num": "70816-1",
+          "name": "Benny's Spaceship, Spaceship, SPACESHIP!",
+          "year": "2014",
+          "theme_id": "578",
+          "parsed_instances": 1325
+        },
+        {
+          "set_num": "75253-1",
+          "name": "Droid Commander",
+          "year": "2019",
+          "theme_id": "158",
+          "parsed_instances": 984
+        },
+        {
+          "set_num": "7637-1",
+          "name": "Farm",
+          "year": "2009",
+          "theme_id": "57",
+          "parsed_instances": 656
+        },
+        {
+          "set_num": "8154-1",
+          "name": "Brick Street Customs",
+          "year": "2008",
+          "theme_id": "112",
+          "parsed_instances": 993
+        },
+        {
+          "set_num": "8245-1",
+          "name": "Robot's Revenge",
+          "year": "1998",
+          "theme_id": "3",
+          "parsed_instances": 1174
+        },
+        {
+          "set_num": "8275-1",
+          "name": "Motorized Bulldozer",
+          "year": "2007",
+          "theme_id": "1",
+          "parsed_instances": 1210
+        },
+        {
+          "set_num": "8855-1",
+          "name": "Prop Plane",
+          "year": "1988",
+          "theme_id": "1",
+          "parsed_instances": 663
+        },
+        {
+          "set_num": "8859-1",
+          "name": "Tractor",
+          "year": "1981",
+          "theme_id": "4",
+          "parsed_instances": 695
+        }
+      ]
     },
     "heldout_real_world_image_hashes": []
   },
   "track_quotas": {
-    "T1_T2_shared_cases": 120,
+    "T1_T2_shared_cases": 100,
     "T3_real_world_cases": 80,
-    "T4_unseen_ldraw_parts": 80,
+    "T4_unseen_ldraw_parts": 53,
     "T4_unseen_external_meshes": 40,
     "T4_zero_shot_assembly_cases": 60,
     "T5_simplification_cases": 100,
     "T5_localized_edit_cases": 100,
     "T6_free_generation_seeds": 64,
     "T6_scale_buckets": {
-      "small_lt_200": 30,
-      "medium_200_600": 20,
-      "large_600_2000_plus": 15
+      "small_lt_200": 50,
+      "medium_200_600": 50,
+      "large_600_2000_plus": 20
     }
   },
-  "manifest_sha256": null
+  "manifest_sha256": "1075d7e0c59d056b4a7d0e49633979afa1686beacaab033b7b12245138593ef4"
 }
